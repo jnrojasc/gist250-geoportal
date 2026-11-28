@@ -423,9 +423,9 @@ class GeoportalMap {
                 this.activeProductGroup.addLayer(tidalLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#0C6B8A;border-radius:50%"></i> Problem 1: Direct x_raw (8.95 m RMSE)</span>
-                <span class="legend-item"><i style="background:#e53e3e;height:3px"></i> Linear 1/tan β Terrace Extrapolation</span>
-                <span class="legend-item"><i style="background:#C2410C;border-radius:50%"></i> Problem 2: MHW Offset (36.42 m RMSE)</span>
+                <span class="legend-item"><i style="background:#0C6B8A;border-radius:50%"></i> Direct x_raw at z_water (8.95 m RMSE)</span>
+                <span class="legend-item"><i style="background:#e53e3e;height:3px"></i> Straight-Line 1/tan β Terrace Overshoot</span>
+                <span class="legend-item"><i style="background:#C2410C;border-radius:50%"></i> Old MHW Slope Offset (36.42 m RMSE)</span>
             `;
         } else if (stepNum === 6) {
             // Step 6: 4-Constellation Direct Overlay (3D Scripps RTK at z_water vs PS 3m vs S2 10m vs Landsat 15m)

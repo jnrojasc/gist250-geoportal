@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GIST 250 Educational Geoportal — Oceanside Multi-Sensor &amp; RTK Shoreline Lab</title>
+    <title>GIST 250 Multi-Sensor Coastal Waterline Geoportal — General GEE + Python Method Validated at Oceanside, CA</title>
     
     <!-- Critical Layout Fallback CSS to prevent blank/collapsed map -->
     <style>
@@ -55,8 +55,8 @@
         <div class="header-branding">
             <img src="assets/logo.png" alt="UCSC Coastal Systems" class="header-logo" onerror="this.style.display='none'">
             <div class="header-title-box">
-                <h1>GIST 250 — Multi-Sensor Coastal Shoreline Geoportal (v3.1)</h1>
-                <p>Oceanside, CA (2023–24 El Niño) &bull; Direct 3D Scripps RTK-GPS Validation at z_water &amp; Near-MSL Slope-Free Ops</p>
+                <h1>GIST 250 — Automated Multi-Sensor Coastal Waterline Geoportal (v3.1)</h1>
+                <p>General GEE + Python Method &bull; Validated at Oceanside, CA (Wide Sand + Armored Reach) &bull; Direct 3D RTK at z_water &amp; Near-MSL Ops</p>
             </div>
         </div>
         <div class="header-badge">
@@ -80,8 +80,8 @@
                 <button class="quick-step-btn" data-step="2" title="Step 2: AROSICS Local Co-registration">2. Coreg</button>
                 <button class="quick-step-btn" data-step="3" title="Step 3: Landsat/USGS Ref & ±50m Buffer">3. Buffer/Ref</button>
                 <button class="quick-step-btn" data-step="4" title="Step 4: Sub-pixel Raw Waterline">4. Waterline</button>
-                <button class="quick-step-btn" data-step="5" title="Step 5: Per-Transect Tidal Correction">5. Tide Shift</button>
-                <button class="quick-step-btn active" data-step="6" title="Step 6: 4-Way Validation vs RTK-GPS">6. RTK vs Sat</button>
+                <button class="quick-step-btn" data-step="5" title="Step 5: Slope-Free Near-MSL Filter vs. Low-Tide Slope Artifact">5. Near-MSL Ops</button>
+                <button class="quick-step-btn active" data-step="6" title="Step 6: Direct 3D RTK-GPS Validation at z_water">6. Direct RTK</button>
                 <button class="quick-step-btn" data-step="7" title="Step 7: El Niño Storm Excursion">7. Change</button>
                 <button class="quick-step-btn" data-step="8" title="Step 8: Coastal Hazard Hotspots">8. Hotspots</button>
             </div>
@@ -101,21 +101,21 @@
             <!-- Floating Active Geographical Product Banner & Legend -->
             <div class="map-product-banner" id="map-product-banner">
                 <div class="banner-top-row">
-                    <strong id="active-product-title">6. Validate vs. Ground Truth — 4-Way Shoreline Overlay</strong>
+                    <strong id="active-product-title">6. Direct 3D RTK-GPS Validation at z_water — Multi-Sensor Overlay</strong>
                     <div class="survey-filter-box">
                         <label for="survey-date-select">RTK Survey Window:</label>
                         <select id="survey-date-select">
                             <option value="2024-02-09" selected>Feb 9–10, 2024 (PS + S2 + RTK | High Tide +1.61m)</option>
-                            <option value="2024-04-05">Apr 2–7, 2024 (PS + S2 + RTK | Spring Tide)</option>
-                            <option value="2023-11-26">Nov 17–26, 2023 (PS + S2 + RTK | Early Winter)</option>
-                            <option value="2023-12-26">Dec 17–26, 2023 (PS + S2 + RTK | Pre-Peak Swell)</option>
-                            <option value="2024-01-25">Jan 23–30, 2024 (PS + S2 + RTK | Post-Extreme Storm)</option>
-                            <option value="2024-03-08">Mar 8–16, 2024 (PS + S2 + RTK | Late Winter)</option>
-                            <option value="ALL">All 6 RTK Survey Windows Combined (PS + S2 + RTK)</option>
+                            <option value="2024-04-05">Apr 2–7, 2024 (PS + S2 + LS + RTK | Sub-MLLW Check)</option>
+                            <option value="2023-11-26">Nov 17–26, 2023 (PS + S2 + LS + RTK | Autumn)</option>
+                            <option value="2023-12-26">Dec 17–26, 2023 (PS + S2 + LS + RTK | Pre-Swell)</option>
+                            <option value="2024-01-25">Jan 23–30, 2024 (PS + S2 + LS + RTK | Post-Storm)</option>
+                            <option value="2024-03-08">Mar 8–16, 2024 (PS + S2 + LS + RTK | Spring)</option>
+                            <option value="ALL">All 6 RTK Survey Windows Combined (Multi-Sensor + RTK)</option>
                         </select>
                     </div>
                 </div>
-                <p id="active-product-desc">Simultaneously maps Scripps RTK-GPS ground-truth MHW surveys, PlanetScope 3 m MHW, Sentinel-2 10 m MHW, and the historical Landsat/USGS baseline across all 55 transects. Click any transect to inspect its profile.</p>
+                <p id="active-product-desc">Compares raw PlanetScope (3 m), Sentinel-2 (10 m), and Landsat 8/9 (15 m) waterlines directly against 3D Scripps RTK-GPS beach profiles at the instantaneous overpass water height z_water (zero beach-slope projection) across 53 transects.</p>
                 <div class="banner-legend" id="active-product-legend"></div>
             </div>
         </div>
@@ -146,13 +146,13 @@
 
             <!-- TAB 2: Multi-Sensor Quality Comparison (Landsat vs Sentinel-2 vs PlanetScope) -->
             <div class="tab-pane" id="tab-quality">
-                <h3>📊 Multi-Sensor Direct Accuracy &amp; Slope Penalty Audit</h3>
-                <p class="pane-subtitle">Blind comparison of PlanetScope (3 m), Sentinel-2 (10 m), and Landsat 8/9 (15/30 m) directly against 3D Scripps RTK-GPS at instantaneous z_water vs. linear MHW slope projection.</p>
+                <h3>📊 Multi-Sensor Waterline Accuracy (GIST 250) vs. Slope Artifact</h3>
+                <p class="pane-subtitle">Blind check of raw PlanetScope (3 m), Sentinel-2 (10 m), and Landsat 8/9 (15/30 m) waterlines directly against 3D Scripps RTK-GPS at overpass z_water vs. old straight-line MHW slope projection (reserved for Capstone).</p>
 
                 <div class="metrics-summary-chips">
                     <div class="metric-chip">
-                        <div class="value">6.07 m</div>
-                        <div class="label">PS 3m Direct RMSE</div>
+                        <div class="value">3.92 / 6.07m</div>
+                        <div class="label">PS 3m (MSL / ≤72h)</div>
                     </div>
                     <div class="metric-chip">
                         <div class="value">10.90 m</div>
@@ -170,13 +170,13 @@
 
                 <!-- Chart: Ablation RMSE Improvement -->
                 <div class="chart-container">
-                    <h4>Problem 1 (Direct at z_water) vs. Problem 2 (MHW Slope Proj.) RMSE (m)</h4>
+                    <h4>Direct Waterline RMSE at z_water (GIST 250) vs. Linear MHW Slope Projection (m)</h4>
                     <canvas id="change-events-chart"></canvas>
                 </div>
 
                 <!-- Table: Ablation Study Details -->
                 <div class="table-card">
-                    <h4>Decoupled Accuracy Audit: Direct z_water vs. MHW Slope Extrapolation</h4>
+                    <h4>Direct z_water Accuracy vs. Linear MHW Slope Artifact (DuckDB v3.1)</h4>
                     <div class="table-scroll">
                         <table class="data-table">
                             <thead>
@@ -286,8 +286,8 @@
                     <div class="fig-header">
                         <h4>Nature Edition Validation &amp; Architecture Figures (v3.1)</h4>
                         <select id="qa-figure-select">
-                            <option value="fig5_multisensor_direct_vs_mhw_and_msl_nature.png" data-caption="Fig. 5 (Nature v3.1): Direct validation at instantaneous z_water proves 6.07 m PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) & Landsat (15.10 m), while Near-MSL ±0.50m filtering retains 27 dates (−45% spread, zero slope).">1. Fig. 5 (v3.1): Direct z_water Validation vs. MHW &amp; Near-MSL Ops</option>
-                            <option value="fig4_multisensor_v3_1_architecture_nature.png" data-caption="Fig. 4 (Nature v3.1): Decoupled 5-stage multi-sensor architecture separating Problem 1 (blind optical waterline localization across PS 3m, S2 10m & Landsat 15/30m) from Problem 2 (sand-terrace slope projection).">2. Fig. 4 (v3.1): Decoupled Multi-Sensor Pipeline Architecture</option>
+                            <option value="fig5_multisensor_direct_vs_mhw_and_msl_nature.png" data-caption="Fig. 5 (v3.1): Direct validation at overpass z_water proves 3.92 m near-MSL and 6.07 m ≤72 h PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) & Landsat (15.10 m), while Near-MSL ±0.50m filtering keeps 27 dates (−45% spread, zero slope).">1. Fig. 5 (v3.1): Direct z_water Validation vs. MHW &amp; Near-MSL Ops</option>
+                            <option value="fig4_multisensor_v3_1_architecture_nature.png" data-caption="Fig. 4 (v3.1): 4-stage GIST 250 multi-sensor pipeline (GEE ingestion → 0.05 px alignment & 2D waterlines → direct 3D RTK validation at z_water → Near-MSL exploitation & handoff to Capstone beach-slope physics).">2. Fig. 4 (v3.1): GIST 250 Multi-Sensor Pipeline &amp; Capstone Handoff</option>
                             <option value="fig_step2_coreg_planet_s2_landsat.png" data-caption="Oceanside Pier & Seawall: Landsat 30m vs. Sentinel-2 10m vs. PlanetScope 3m + Step 2 Local Co-Registration (|dr| = 1.83 m median shift).">3. Multi-Sensor Riprap &amp; Co-Registration Comparison</option>
                             <option value="fig_arosics_shift_vectors.png" data-caption="Step 2 Sub-Pixel Co-Registration across 26/26 PlanetScope 3 m strips locked to Sentinel-2 Band 4 (0.05 px urban NCC = 0.941).">4. Sub-Pixel Co-Registration Shift Vectors</option>
                             <option value="oceanside_multisensor_events_v4_timeseries.png" data-caption="Multi-Sensor Storm Retreat & Recovery Time Series with CDIP 045 Significant Wave Height (Hs).">5. El Niño Storm Events + CDIP 045 Waves</option>
@@ -300,7 +300,7 @@
                         <a id="qa-figure-link" href="assets/figures/fig5_multisensor_direct_vs_mhw_and_msl_nature.png" target="_blank" rel="noopener">
                             <img id="qa-figure-img" src="assets/figures/fig5_multisensor_direct_vs_mhw_and_msl_nature.png" alt="Validation QA Figure" />
                         </a>
-                        <p id="qa-figure-caption">Fig. 5 (Nature v3.1): Direct validation at instantaneous z_water proves 6.07 m PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) &amp; Landsat (15.10 m), while Near-MSL ±0.50m filtering retains 27 dates (−45% spread, zero slope).</p>
+                        <p id="qa-figure-caption">Fig. 5 (v3.1): Direct validation at overpass z_water proves 3.92 m near-MSL and 6.07 m ≤72 h PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) &amp; Landsat (15.10 m), while Near-MSL ±0.50m filtering keeps 27 dates (−45% spread, zero slope).</p>
                     </div>
                 </div>
             </div>
@@ -318,18 +318,18 @@
     
     <!-- Footer -->
     <footer class="footer">
-        <p><strong>&copy; 2026 GIST 250 Multi-Sensor Geoportal (Modelo v3.1) | UCSC Coastal Systems Analysis</strong> &bull; Author: <a href="https://github.com/jnrojasc" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">James Rojas (jnrojasc)</a></p>
-        <p>Data Sources: PlanetScope SuperDove SR (3m), Sentinel-2 TOA+CS+ (10m), Landsat 8/9 C2 TOA (15/30m), 3D Scripps RTK-GPS Profiles &bull; Updated: <span id="last-update">Loading...</span></p>
+        <p><strong>&copy; 2026 GIST 250 Automated Multi-Sensor Coastal Waterline Geoportal (Modelo v3.1) | UCSC</strong> &bull; Author: <a href="https://github.com/jnrojasc" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">James Rojas (jnrojasc)</a></p>
+        <p>General GEE + Python Pipeline Validated at Oceanside, CA: PlanetScope SR (3m), Sentinel-2 (10m), Landsat 8/9 (15/30m) &amp; 3D Scripps RTK-GPS &bull; Updated: <span id="last-update">Loading...</span></p>
     </footer>
     
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     
     <!-- Modular Application Scripts with Cache-Busting Version Query Strings -->
-    <script src="js/pipeline-explainer.js?v=3.1.0"></script>
-    <script src="js/metrics.js?v=3.1.0"></script>
-    <script src="js/map.js?v=3.1.0"></script>
-    <script src="js/data-fetcher.js?v=3.1.0"></script>
-    <script src="js/main.js?v=3.1.0"></script>
+    <script src="js/pipeline-explainer.js?v=3.1.1"></script>
+    <script src="js/metrics.js?v=3.1.1"></script>
+    <script src="js/map.js?v=3.1.1"></script>
+    <script src="js/data-fetcher.js?v=3.1.1"></script>
+    <script src="js/main.js?v=3.1.1"></script>
 </body>
 </html>

@@ -31,10 +31,6 @@ html, body {
     overflow: hidden;
 }
 
-.metric-chip .value, .data-table td, .sat-date-badge, .popup-row .prop-val {
-    font-variant-numeric: tabular-nums;
-}
-
 /* Header */
 .header {
     background: linear-gradient(135deg, var(--ucsc-dark-blue), var(--ucsc-blue), var(--ucsc-light-blue));
@@ -792,3 +788,6 @@ html, body {
         font-weight: 700;
     }
 }
+
+/* Tabular numbers for aligned coordinates and metrics */
+.metric-chip .value, .data-table td, .sat-date-badge, .rmse-pill { font-variant-numeric: tabular-nums; }

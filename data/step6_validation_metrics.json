@@ -1,5 +1,5 @@
 {
-  "schema_version": "v3.1.0",
+  "schema_version": "v3.1.1",
   "v3_1_direct_ps_rmse_m": 8.6462,
   "v3_1_direct_setup_ps_rmse_m": 6.0702,
   "v3_1_direct_66h_ps_rmse_m": 3.3955,
@@ -531,7 +531,17 @@
   "ablation_metrics": [
     {
       "sensor": "PlanetScope (3.0m SR)",
-      "stage": "Problem 1: Direct at z_water \u226466h (AD12, 0 slope)",
+      "stage": "Near-MSL (\u00b10.50m) + Direct z_tide \u226472h (0 tan \u03b2)",
+      "n_pairs": 8,
+      "bias_raw_m": -3.14,
+      "rmse_raw_m": 3.92,
+      "bias_mhw_m": -3.14,
+      "rmse_mhw_m": 3.92,
+      "mae_mhw_m": 3.17
+    },
+    {
+      "sensor": "PlanetScope (3.0m SR)",
+      "stage": "Direct at z_water \u226466h (AD12 Riprap, 0 tan \u03b2)",
       "n_pairs": 13,
       "bias_raw_m": -1.61,
       "rmse_raw_m": 3.4,
@@ -541,7 +551,7 @@
     },
     {
       "sensor": "PlanetScope (3.0m SR)",
-      "stage": "Problem 1: Direct at z_water \u226472h (NEG_NDWI, 0 tan \u03b2)",
+      "stage": "Direct at z_water \u226472h All Tides (NEG_NDWI, 0 tan \u03b2)",
       "n_pairs": 29,
       "bias_raw_m": -0.83,
       "rmse_raw_m": 6.07,
@@ -551,7 +561,7 @@
     },
     {
       "sensor": "PlanetScope (3.0m SR)",
-      "stage": "Spectral Baseline: NmB (NIR\u2212Blue) Direct at z_water \u226472h",
+      "stage": "Spectral Check: NmB (NIR\u2212Blue) Direct at z_water \u226472h",
       "n_pairs": 32,
       "bias_raw_m": -5.74,
       "rmse_raw_m": 8.38,
@@ -561,7 +571,7 @@
     },
     {
       "sensor": "PlanetScope (3.0m SR)",
-      "stage": "Problem 2: Linear MHW Slope Proj. \u226472h (+14.9m terrace bias)",
+      "stage": "Old Linear MHW Slope Proj. \u226472h (+14.9m terrace artifact)",
       "n_pairs": 17,
       "bias_raw_m": -0.83,
       "rmse_raw_m": 5.31,
@@ -571,7 +581,7 @@
     },
     {
       "sensor": "PlanetScope (3.0m SR)",
-      "stage": "Sub-MLLW Pass 7217373 (Apr 02, \u22120.10m): Direct vs MHW",
+      "stage": "Apr 02 Sub-MLLW (\u22120.10m): Direct z_water vs Old MHW",
       "n_pairs": 14,
       "bias_raw_m": -4.12,
       "rmse_raw_m": 8.95,
@@ -581,7 +591,7 @@
     },
     {
       "sensor": "Sentinel-2 (10.0m SWIR1)",
-      "stage": "Problem 1: Direct at z_water \u226472h (6/6 RTK surveys, 0 tan \u03b2)",
+      "stage": "Direct at z_water \u226472h (6/6 RTK surveys, 0 tan \u03b2)",
       "n_pairs": 126,
       "bias_raw_m": 0.45,
       "rmse_raw_m": 10.9,
@@ -591,7 +601,7 @@
     },
     {
       "sensor": "Sentinel-2 (10.0m SWIR1)",
-      "stage": "Problem 2: Linear MHW Slope Proj. \u226472h (+2.7m slope bias)",
+      "stage": "Old Linear MHW Slope Proj. \u226472h (+2.7m slope artifact)",
       "n_pairs": 91,
       "bias_raw_m": 0.45,
       "rmse_raw_m": 12.35,
@@ -601,7 +611,7 @@
     },
     {
       "sensor": "Landsat 8/9 (15m Pan / 30m)",
-      "stage": "Problem 1: Direct at z_water \u226472h (15m Pan SWIR1, 0 tan \u03b2)",
+      "stage": "Direct at z_water \u226472h (15m Pan SWIR1, 0 tan \u03b2)",
       "n_pairs": 39,
       "bias_raw_m": 3.84,
       "rmse_raw_m": 15.1,
@@ -611,7 +621,7 @@
     },
     {
       "sensor": "Landsat 8/9 (15m Pan / 30m)",
-      "stage": "Problem 2: Linear MHW Slope Proj. \u226472h (+11.3m slope bias)",
+      "stage": "Old Linear MHW Slope Proj. \u226472h (+11.3m slope artifact)",
       "n_pairs": 21,
       "bias_raw_m": 3.84,
       "rmse_raw_m": 19.73,
@@ -627,8 +637,8 @@
       "revisit_days": 8,
       "usable_scenes_winter": "10 clear dates (1.4/mo)",
       "oceanside_rmse_m": "15.10 m Direct (31.0 m MHW)",
-      "role": "Historical baseline + CoastSat 20-feature SWIR1 + PCA pan-sharpening",
-      "limitation": "15\u201330 m pixel mixes granite riprap, narrow sand & surf; +11.3 m MHW slope penalty."
+      "role": "Public SWIR1 baseline + CoastSat 20-feature NN + PCA pan-sharpening",
+      "limitation": "Reliable on wide sand; 15\u201330 m pixel mixes rock, sand & surf on <25 m armored reaches."
     },
     {
       "sensor": "Sentinel-2 MSI (10m SWIR1)",
@@ -637,25 +647,25 @@
       "usable_scenes_winter": "25 clear dates (3.6/mo)",
       "oceanside_rmse_m": "10.90 m Direct (15.0 m MHW)",
       "role": "Urban B4 geodetic anchor + 1610 nm SWIR1 MNDWI across 6/6 RTK surveys",
-      "limitation": "10 m pixel (20 m SWIR1) blurs <15 m armored pinch-points; tracks wave setup/swash."
+      "limitation": "10 m pixel (20 m SWIR1) blurs narrow <15 m riprap pinch-points."
     },
     {
       "sensor": "PlanetScope SuperDove (3.0m SR)",
       "pixel_size_m": 3.0,
       "revisit_days": 1,
       "usable_scenes_winter": "26 strips / 24 dates (3.4/mo)",
-      "oceanside_rmse_m": "6.07 m Direct (3.40 m \u226466h)",
-      "role": "3\u20138 px across narrow riprap + 0.05 px S2 lock + Purged OOF MLP + NEG_NDWI",
-      "limitation": "No SWIR1 band; linear MHW slope projection adds +14.9 m terrace artifact on sub-MLLW passes."
+      "oceanside_rmse_m": "3.92 m MSL / 6.07 m All",
+      "role": "3\u20138 px across narrow foreshore + 0.05 px S2 lock + Purged MLP + NEG_NDWI",
+      "limitation": "No SWIR1 band; old linear MHW projection added +14.9 m terrace error (Capstone scope)."
     },
     {
       "sensor": "Multi-Sensor Near-MSL Ops (\u00b10.50m)",
       "pixel_size_m": 3.0,
       "revisit_days": 7,
-      "usable_scenes_winter": "27 MSL / 31 MHW dates (3.9\u20134.4/mo)",
-      "oceanside_rmse_m": "6.81 m Multi (0 tan \u03b2)",
-      "role": "Operational tide-band filtering (|z_tide \u2212 0.774m| \u2264 0.50m) with zero slope bias",
-      "limitation": "Cuts PlanetScope tidal spread \u221245% without slope estimation; non-linear terraces -> Capstone."
+      "usable_scenes_winter": "27 Near-MSL dates (3.9/mo)",
+      "oceanside_rmse_m": "3.92 m PS (0 tan \u03b2)",
+      "role": "Routine slope-free exploitation (|z_tide \u2212 0.774m| \u2264 0.50m) on any coast",
+      "limitation": "Cuts PlanetScope tidal spread \u221245% without slope models; out-of-phase tides -> Capstone."
     },
     {
       "sensor": "Scripps 3D RTK-GPS Wheelie (Truth)",
@@ -664,7 +674,7 @@
       "usable_scenes_winter": "6 valid 3D surveys (13,204 bins)",
       "oceanside_rmse_m": "< 0.05 m (3D Reference)",
       "role": "1-m cross-shore NAVD88 elevation profiles interpolated directly at z_water(t)",
-      "limitation": "Labor-intensive monthly walk; Oct 29, 2023 survey rejected (uncalibrated z \u2248 400 m)."
+      "limitation": "Field benchmark; Oct 29, 2023 survey excluded (uncalibrated z \u2248 400 m)."
     }
   ],
   "transect_profiles": {
@@ -48167,5 +48177,6 @@
         }
       ]
     }
-  }
+  },
+  "v3_1_near_msl_direct_ps_rmse_m": 3.9233
 }

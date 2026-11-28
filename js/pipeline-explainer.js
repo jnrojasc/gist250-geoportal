@@ -40,28 +40,28 @@ class PipelineExplainer {
                 number: 4,
                 title: '4. Sub-pixel Waterline',
                 tool: 'Marching squares · PS NEG_NDWI + CoastSat SWIR1 (S2 & L8/9)',
-                whatWeAdd: 'Problem 1: Multi-sensor waterline extraction across nested 3/10/15/30 m grids',
+                whatWeAdd: 'GIST 250 Core: General multi-sensor extraction across nested 3/10/15/30 m grids',
                 geoProductTitle: 'Instantaneous Multi-Sensor Waterlines (x_raw) at Overpass Water Level',
-                geoProductExplanation: 'Shows the raw wet/dry boundary (x_raw) extracted blind at overpass timestamp across PlanetScope (3 m SR), Sentinel-2 (10 m SWIR1), and pansharpened Landsat 8/9 (15 m SWIR1), yielding 49 unique clear winter dates.',
+                geoProductExplanation: 'Shows the raw wet/dry boundary (x_raw) extracted blind at overpass timestamp across PlanetScope (3 m SR), Sentinel-2 (10 m SWIR1), and pansharpened Landsat 8/9 (15 m SWIR1), yielding 49 unique clear dates.',
                 technical: 'Applies Green II − NIR (NEG_NDWI) on 3-m SuperDove alongside SHA-256-verified 20-feature CoastSat SWIR1 classifiers on nested 10/15/30-m grids inside a tide-centered ±50 m corridor.'
             },
             {
                 number: 5,
                 title: '5. Near-MSL Ops vs. Slope',
-                tool: 'Near-MSL Tide Filter (|z − 0.774 m| ≤ 0.50 m) vs. Linear tan β',
-                whatWeAdd: 'Decouples Problem 1 (waterline placement) from Problem 2 (sand-terrace slope bias)',
-                geoProductTitle: 'Sub-MLLW Flat-Terrace Slope Artifact (x_raw vs. Linear x_MHW Shift)',
-                geoProductExplanation: 'Demonstrates on the Apr 2, 2024 sub-MLLW pass (−0.10 m NAVD88) why direct waterline placement succeeds (8.95 m RMSE at z_water) while linear 1/tan β projection to MHW creates a +27.5 m terrace artifact (36.42 m RMSE).',
-                technical: 'Operational exploitation filters passes near Mean Sea Level (+0.774 m ± 0.50 m), retaining 27 multi-sensor dates (3.9/mo) and cutting tidal spread −45% with zero tan β assumptions.'
+                tool: 'Near-MSL Tide Filter (|z − 0.774 m| ≤ 0.50 m) vs. Capstone Slope Physics',
+                whatWeAdd: 'Keeps passes near Mean Sea Level (0 tan β); hands slope physics to Capstone',
+                geoProductTitle: 'Sub-MLLW Low-Tide Slope Artifact (x_raw vs. Straight-Line x_MHW Shift)',
+                geoProductExplanation: 'Shows on the Apr 2, 2024 low-tide pass (−0.10 m NAVD88) that our extracted waterline sits on the water edge (8.95 m RMSE at z_water), whereas straight-line 1/tan β projection to MHW created a +27.5 m terrace artifact (36.42 m RMSE).',
+                technical: 'For slope-free routine monitoring, filtering passes near Mean Sea Level (+0.774 m ± 0.50 m) keeps 27 multi-sensor dates (3.9/mo) and cuts tidal spread −45% (3.92 m PS direct RMSE), leaving beach-slope assimilation for the Capstone.'
             },
             {
                 number: 6,
                 title: '6. Direct 3D RTK Validation',
                 tool: '3D Scripps RTK-GPS Profiles (z_water) + PS 3m + S2 10m + L8/9 15m',
-                whatWeAdd: 'Blind direct validation at instantaneous z_water across all 6 winter RTK surveys',
+                whatWeAdd: 'Blind direct check at overpass water height z_water across all 6 RTK surveys',
                 geoProductTitle: '4-Constellation Direct Overlay: 3D RTK (z_water) vs. PS 3m vs. S2 10m vs. Landsat 15m',
-                geoProductExplanation: 'Simultaneously maps 3D Scripps RTK-GPS beach profiles interpolated at z_water against PlanetScope 3 m, Sentinel-2 10 m, and Landsat 8/9 15 m waterlines across all 6 valid winter surveys (Nov 2023 – Apr 2024).',
-                technical: 'Evaluated blind at z_water (≤72 h, zero 1/tan β projection): PlanetScope 3 m achieves 6.07 m RMSE (3.40 m ≤66 h), outperforming Sentinel-2 10 m (10.90 m) and Landsat 8/9 15/30 m (15.10 / 14.96 m).'
+                geoProductExplanation: 'Maps 3D Scripps RTK-GPS beach profiles interpolated directly at z_water against PlanetScope 3 m, Sentinel-2 10 m, and Landsat 8/9 15 m waterlines across both wide sandy (North) and narrow armored (South) reaches.',
+                technical: 'Checked blind at z_water (0 slope projection): PlanetScope 3 m achieves 3.92 m RMSE near Mean Sea Level (3.40 m ≤66 h; 6.07 m across all ≤72 h passes), improving on Sentinel-2 10 m (10.90 m) and Landsat 8/9 15/30 m (15.10 / 14.96 m).'
             },
             {
                 number: 7,

@@ -13,7 +13,7 @@ class DataFetcher {
     async fetchJson(relativePath) {
         try {
             const sep = relativePath.includes('?') ? '&' : '?';
-            const response = await fetch(`${this.baseUrl}${relativePath}${sep}v=3.1.0`, { cache: 'no-store' });
+            const response = await fetch(`${this.baseUrl}${relativePath}${sep}v=3.1.1`, { cache: 'no-store' });
             if (!response.ok) {
                 console.warn(`[DataFetcher] Warning: HTTP ${response.status} loading ${relativePath}`);
                 return null;

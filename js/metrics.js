@@ -89,20 +89,20 @@ class MetricsDashboard {
                 ],
                 datasets: [
                     {
-                        label: 'Problem 1: Direct at z_water (0 tan β)',
+                        label: 'Direct at z_water (GIST 250, 0 tan β)',
                         data: [6.07, 10.90, 15.10, 8.95],
                         backgroundColor: '#0C6B8A',
                         borderRadius: 4
                     },
                     {
-                        label: 'Problem 2: Linear MHW Slope Proj. (1/tan β)',
+                        label: 'Linear MHW Slope Proj. (Old 1/tan β)',
                         data: [20.21, 15.02, 31.03, 36.42],
                         backgroundColor: '#C2410C',
                         borderRadius: 4
                     },
                     {
-                        label: 'Near-MSL / Modal ±0.50m (0 tan β)',
-                        data: [3.74, 7.18, 7.23, null],
+                        label: 'Near-MSL ±0.50m Direct z_tide (0 tan β)',
+                        data: [3.92, 7.18, 7.23, null],
                         backgroundColor: '#15803D',
                         borderRadius: 4
                     }
