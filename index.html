@@ -218,6 +218,49 @@
                     </div>
                 </div>
 
+                <!-- Table: Multi-Sensor Image Funnel (122 -> 49 -> 27 Days) -->
+                <div class="table-card">
+                    <h4>Multi-Sensor Image Funnel: 122 Cloud Scenes → 49 Clear Days → 27 Mid-Tide Days</h4>
+                    <div class="table-scroll">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Satellite Fleet</th>
+                                    <th>1. Cloud Scenes</th>
+                                    <th>2. Clear (&ge;80%)</th>
+                                    <th>3. Mid-Tide (&plusmn;0.5m)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>PlanetScope (3 m)</strong></td>
+                                    <td>56 (46 strips)</td>
+                                    <td>26 strips (24 d)</td>
+                                    <td><span class="rmse-pill">10 days</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sentinel-2 (10 m)</strong></td>
+                                    <td>40 scenes</td>
+                                    <td>25 days</td>
+                                    <td><span class="rmse-pill">16 days</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Landsat 8/9 (15/30 m)</strong></td>
+                                    <td>26 scenes</td>
+                                    <td>10 days</td>
+                                    <td><span class="rmse-pill">5 days</span></td>
+                                </tr>
+                                <tr style="background:#fffbeb;">
+                                    <td><strong>Combined 3 Fleets</strong></td>
+                                    <td><strong>122 scenes</strong></td>
+                                    <td><strong>61 passes (49 d)</strong></td>
+                                    <td><span class="rmse-pill" style="background:#fef3c7;color:#92400e;border-color:#f59e0b;">27 days (~1/wk)</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
                 <!-- Chart: Monthly Cloud-Free Usable Days -->
                 <div class="chart-container">
                     <h4>Usable Cloud-Free Overpass Days / Month (El Niño 2023–24)</h4>
@@ -293,6 +336,7 @@
                             <option value="fig6_multisensor_complementarity_elnino_timeline.png" data-caption="Fig. 6 (Slide 6): Keeping mid-tide photos (±0.5 m of Mean Sea Level) across PlanetScope (3 m), Sentinel-2 (10 m), and Landsat (15 m) yields 27 shorelines (~1/week) that catch ~30 m of El Niño beach loss weeks before monthly GPS walks — with zero beach-slope math.">1. Fig. 6 (Slide 6): 3 Satellites Tracking El Niño Over Time</option>
                             <option value="fig5_multisensor_direct_vs_mhw_and_msl_nature.png" data-caption="Fig. 5 (Slide 5): Checking directly at the photo's real water height proves 3.92 m mid-tide (~1 car length) and 6.07 m overall accuracy on 3-m PlanetScope (dropping Apr 02 low-tide error from 36.4 m to 8.95 m).">2. Fig. 5 (Slide 5): Real Water-Height Check vs. Old Slope Guess</option>
                             <option value="fig4_multisensor_v3_1_architecture_nature.png" data-caption="Fig. 4 (Slide 3): 4-stage GIST 250 workflow (cloud clips → 15 cm street lock & ML → direct 3D GPS check → mid-tide tracking & handoff to Capstone sandbar physics).">3. Fig. 4 (Slide 3): Simple Workflow &amp; Bridge to Capstone</option>
+                            <option value="fig4b_multisensor_image_funnel_nature.png" data-caption="Slide 4 Image Funnel: Two automatic filters narrow 122 satellite scenes in Google Earth Engine down to 49 cloud-free days (~7/month) and 27 clean mid-tide days (~1/week: 10 PlanetScope, 16 Sentinel-2, 5 Landsat) with zero beach-slope math.">4. Slide 4: Image Funnel (122 Scenes → 49 Clear → 27 Mid-Tide)</option>
                             <option value="fig_step2_coreg_planet_s2_landsat.png" data-caption="Slide 2 Zoom: Basketball-court pixels (Landsat 30 m) vs. Sentinel-2 (10 m) vs. car-lane pixels (PlanetScope 3 m) on narrow rock-backed sand.">4. Slide 2: Basketball-Court vs. Car-Lane Pixels</option>
                             <option value="fig_arosics_shift_vectors.png" data-caption="Step 2 Street Lock: All 26 clear PlanetScope 3-m passes locked onto fixed city streets within 15 cm (~1.8 m camera wobble removed).">5. Step 2: 15-cm Street-Lock Alignment Vectors</option>
                             <option value="qa_profiles_20240209.png" data-caption="3D Scripps GPS beach walks (elevation vs. distance) on Feb 9, 2024.">6. 3D GPS Beach Profiles — Feb 9, 2024</option>
