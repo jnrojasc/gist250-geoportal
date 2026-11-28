@@ -137,13 +137,22 @@ class GeoportalApp {
         document.getElementById('download-geojson')?.addEventListener('click', () => this.downloadGeoJSON());
         document.getElementById('download-csv')?.addEventListener('click', () => this.downloadCSV());
 
-        // Mobile sidebar toggle
+        // Mobile & Desktop collapsible sidebar toggle (Roth progressive disclosure)
         const toggleBtn = document.getElementById('sidebar-toggle');
+        const desktopToggleBtn = document.getElementById('desktop-sidebar-toggle');
         const sidebar = document.getElementById('sidebar');
         if (toggleBtn && sidebar) {
             toggleBtn.addEventListener('click', e => {
                 e.stopPropagation();
                 sidebar.classList.toggle('active');
+                setTimeout(() => { if (this.mapInstance?.map) this.mapInstance.map.invalidateSize(); }, 280);
+            });
+        }
+        if (desktopToggleBtn && sidebar) {
+            desktopToggleBtn.addEventListener('click', () => {
+                const collapsed = sidebar.classList.toggle('collapsed');
+                desktopToggleBtn.textContent = collapsed ? '◧ Show Lab Panel' : '◨ Full Map';
+                setTimeout(() => { if (this.mapInstance?.map) this.mapInstance.map.invalidateSize(); }, 260);
             });
         }
     }

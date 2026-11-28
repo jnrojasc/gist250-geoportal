@@ -31,6 +31,10 @@ html, body {
     overflow: hidden;
 }
 
+.metric-chip .value, .data-table td, .sat-date-badge, .popup-row .prop-val {
+    font-variant-numeric: tabular-nums;
+}
+
 /* Header */
 .header {
     background: linear-gradient(135deg, var(--ucsc-dark-blue), var(--ucsc-blue), var(--ucsc-light-blue));
@@ -118,13 +122,25 @@ html, body {
     background: #0b1e36;
 }
 
-/* Floating Quick Step Bar on Map */
-.map-step-bar {
+/* Stacked Collision-Proof Top Map HUD (Steps + Camera View) */
+.map-top-hud {
     position: absolute;
     top: 10px;
     left: 55px;
     right: 12px;
     z-index: 900;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    pointer-events: none;
+}
+
+.map-step-bar,
+.map-sat-bar {
+    pointer-events: auto;
+}
+
+.map-step-bar {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -171,11 +187,6 @@ html, body {
 
 /* Floating Satellite Imagery Overlay Bar on Map */
 .map-sat-bar {
-    position: absolute;
-    top: 52px;
-    left: 55px;
-    right: 12px;
-    z-index: 899;
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -184,7 +195,7 @@ html, body {
     backdrop-filter: blur(6px);
     padding: 5px 10px;
     border-radius: 8px;
-    border: 1px solid rgba(0, 181, 216, 0.35);
+    border: 1px solid rgba(86, 180, 233, 0.40);
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
 }
 
@@ -312,10 +323,10 @@ html, body {
     height: 12px;
 }
 
-/* Right Educational Sidebar */
+/* Right Educational Sidebar (Map-First >= 70% Canvas + Collapsible Drawer) */
 .sidebar {
-    width: 520px;
-    min-width: 440px;
+    width: 430px;
+    min-width: 390px;
     height: 100%;
     background: var(--card-bg);
     border-left: 3px solid var(--ucsc-blue);
@@ -323,6 +334,58 @@ html, body {
     flex-direction: column;
     z-index: 1000;
     box-shadow: -4px 0 16px rgba(0, 0, 0, 0.08);
+    transition: width 0.22s ease, min-width 0.22s ease;
+}
+
+.sidebar.collapsed {
+    width: 0;
+    min-width: 0;
+    border-left: none;
+    overflow: hidden;
+}
+
+.desktop-collapse-btn {
+    background: rgba(255, 204, 0, 0.18);
+    color: #ffffff;
+    border: 1px solid rgba(255, 204, 0, 0.75);
+    padding: 5px 11px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.desktop-collapse-btn:hover {
+    background: var(--ucsc-gold);
+    color: #002b49;
+}
+
+.map-reset-btn {
+    width: 34px;
+    height: 34px;
+    background: #ffffff;
+    color: #0b1e36;
+    border: none;
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-reset-btn:hover {
+    background: #ebf8ff;
+    color: var(--ucsc-blue);
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible,
+.pipeline-step:focus-visible {
+    outline: 2px solid var(--ucsc-gold);
+    outline-offset: 2px;
 }
 
 /* Sidebar Tabs */
@@ -788,6 +851,3 @@ html, body {
         font-weight: 700;
     }
 }
-
-/* Tabular numbers for aligned coordinates and metrics */
-.metric-chip .value, .data-table td, .sat-date-badge, .rmse-pill { font-variant-numeric: tabular-nums; }

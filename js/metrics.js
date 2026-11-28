@@ -1,5 +1,6 @@
 /**
- * GIST 250 Geoportal - Educational Metrics, Sensor Quality Comparison & RTK-GPS Inspector
+ * GIST 250 Geoportal - Plain-Language Metrics, Multi-Sensor Complementarity & 3D GPS Inspector
+ * Okabe-Ito colorblind-safe palette + Slide 1-7 parity
  */
 
 class MetricsDashboard {
@@ -27,21 +28,21 @@ class MetricsDashboard {
                 labels: ['Oct 23', 'Nov 23', 'Dec 23', 'Jan 24', 'Feb 24', 'Mar 24', 'Apr 24'],
                 datasets: [
                     {
-                        label: 'PlanetScope (3m)',
-                        data: [11, 9, 12, 7, 7, 10, 6],
-                        backgroundColor: '#005A9C',
+                        label: 'PlanetScope 3 m (24 clear d)',
+                        data: [4, 2, 3, 2, 4, 5, 4],
+                        backgroundColor: '#0072B2',
                         borderRadius: 3
                     },
                     {
-                        label: 'Sentinel-2 (10m)',
-                        data: [3, 5, 3, 4, 5, 3, 3],
-                        backgroundColor: '#00b5d8',
+                        label: 'Sentinel-2 10 m (25 clear d)',
+                        data: [3, 4, 3, 4, 4, 3, 4],
+                        backgroundColor: '#009E73',
                         borderRadius: 3
                     },
                     {
-                        label: 'Landsat 8/9 (30m)',
-                        data: [1, 2, 1, 1, 2, 1, 1],
-                        backgroundColor: '#a0aec0',
+                        label: 'Landsat 8/9 15 m (10 clear d)',
+                        data: [0, 1, 2, 1, 2, 3, 1],
+                        backgroundColor: '#D55E00',
                         borderRadius: 3
                     }
                 ]
@@ -57,14 +58,14 @@ class MetricsDashboard {
                     },
                     tooltip: {
                         callbacks: {
-                            label: c => `${c.dataset.label}: ${c.parsed.y} usable days`
+                            label: c => `${c.dataset.label}: ${c.parsed.y} clear dates`
                         }
                     }
                 },
                 scales: {
                     y: {
                         beginAtZero: true,
-                        title: { display: true, text: 'Usable Days / Month', font: { size: 10 } }
+                        title: { display: true, text: 'Clear Dates / Month', font: { size: 10 } }
                     },
                     x: {
                         ticks: { font: { size: 10 } }
@@ -82,28 +83,28 @@ class MetricsDashboard {
             type: 'bar',
             data: {
                 labels: [
-                    'PlanetScope 3.0 m SR',
-                    'Sentinel-2 10.0 m SWIR1',
-                    'Landsat 8/9 15 m Pan',
-                    'Apr 02 Sub-MLLW (−0.10 m)'
+                    'PlanetScope 3 m (Car-Lane)',
+                    'Sentinel-2 10 m (Public)',
+                    'Landsat 15 m (Public)',
+                    'Apr 2 Low-Tide Check'
                 ],
                 datasets: [
                     {
-                        label: 'Direct at z_water (GIST 250, 0 tan β)',
-                        data: [6.07, 10.90, 15.10, 8.95],
-                        backgroundColor: '#0C6B8A',
-                        borderRadius: 4
-                    },
-                    {
-                        label: 'Linear MHW Slope Proj. (Old 1/tan β)',
-                        data: [20.21, 15.02, 31.03, 36.42],
-                        backgroundColor: '#C2410C',
-                        borderRadius: 4
-                    },
-                    {
-                        label: 'Near-MSL ±0.50m Direct z_tide (0 tan β)',
+                        label: 'Mid-Tide ±0.5m Direct (Zero Slope Math)',
                         data: [3.92, 7.18, 7.23, null],
-                        backgroundColor: '#15803D',
+                        backgroundColor: '#009E73',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'All Tides Direct at Water Height',
+                        data: [6.07, 10.90, 15.10, 8.95],
+                        backgroundColor: '#0072B2',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Old High-Tide Slope Guess (Fake Error)',
+                        data: [20.21, 15.02, 31.03, 36.42],
+                        backgroundColor: '#D55E00',
                         borderRadius: 4
                     }
                 ]
@@ -119,14 +120,14 @@ class MetricsDashboard {
                     },
                     tooltip: {
                         callbacks: {
-                            label: c => `${c.dataset.label}: ${c.parsed.y} m vs. 3D Scripps RTK`
+                            label: c => `${c.dataset.label}: ${c.parsed.y} m vs. 3D GPS`
                         }
                     }
                 },
                 scales: {
                     y: {
                         beginAtZero: true,
-                        title: { display: true, text: 'RMSE vs. 3D Scripps RTK-GPS (m)', font: { size: 10 } }
+                        title: { display: true, text: 'Error vs. 3D GPS Beach Walk (m)', font: { size: 10 } }
                     },
                     x: {
                         ticks: { font: { size: 9 } }
@@ -153,17 +154,17 @@ class MetricsDashboard {
                     legend: {
                         display: true,
                         position: 'top',
-                        labels: { boxWidth: 10, font: { size: 10 } }
+                        labels: { boxWidth: 10, font: { size: 9.5 } }
                     },
                     tooltip: {
                         callbacks: {
-                            label: c => `${c.dataset.label}: ${c.parsed.y} m from origin`
+                            label: c => `${c.dataset.label}: ${c.parsed.y} m from back-beach`
                         }
                     }
                 },
                 scales: {
                     y: {
-                        title: { display: true, text: 'MHW Cross-Shore Position (m)', font: { size: 10 } }
+                        title: { display: true, text: 'Beach Width to Water (m)', font: { size: 10 } }
                     },
                     x: {
                         ticks: { font: { size: 9 } }
@@ -176,7 +177,6 @@ class MetricsDashboard {
     updateMetrics(allData) {
         if (!allData) return;
 
-        // 1. Update Usable Days Chart from step1Screening
         if (allData.step1Screening?.monthly_usable_days && this.usableDaysChart) {
             const m = allData.step1Screening.monthly_usable_days;
             this.usableDaysChart.data.labels = m.map(d => d.month);
@@ -186,7 +186,6 @@ class MetricsDashboard {
             this.usableDaysChart.update();
         }
 
-        // 2. Populate Sensor Comparison Table & Ablation Table
         if (allData.step6Metrics) {
             this.transectProfiles = allData.step6Metrics.transect_profiles || {};
             this.renderSensorComparisonTable(allData.step6Metrics.sensor_comparison || []);
@@ -207,7 +206,7 @@ class MetricsDashboard {
                 <td>${r.revisit_days} d</td>
                 <td>${r.usable_scenes_winter}</td>
                 <td><span class="rmse-pill">${r.oceanside_rmse_m}</span></td>
-                <td>${r.role}<br><small style="color:#718096"><em>Note: ${r.limitation}</em></small></td>
+                <td>${r.role}<br><small style="color:#4a5568"><em>Trade-off: ${r.limitation}</em></small></td>
             </tr>
         `
             )
@@ -237,14 +236,16 @@ class MetricsDashboard {
         const sel = document.getElementById('transect-select');
         if (!sel || transectIds.length === 0) return;
 
-        const preferred = 'CA_S017_T042';
+        // Default to CA_S018_T001 (North Sandy Beach featured in Slide 6 El Niño timeline!)
+        const preferred = transectIds.includes('CA_S018_T001') ? 'CA_S018_T001' : 'CA_S017_T042';
         sel.innerHTML = transectIds
             .map(tid => {
                 const prof = this.transectProfiles[tid];
                 const nRtk = prof?.rtk_surveys?.length || 0;
-                const nPs = prof?.ps_observations?.length || 0;
-                const nLs = prof?.ls_observations?.length || 0;
-                const badge = nRtk > 0 ? ` (${nRtk} RTK · ${nPs} PS · ${nLs} LS)` : '';
+                const nPs = (prof?.ps_observations || []).filter(o => o.in_msl_050m).length;
+                const nS2 = (prof?.s2_observations || []).filter(o => o.in_msl_050m).length;
+                const nLs = (prof?.ls_observations || []).filter(o => o.in_msl_050m).length;
+                const badge = nRtk > 0 ? ` (${nRtk} GPS · ${nPs + nS2 + nLs} Mid-Tide Sat)` : '';
                 return `<option value="${tid}" ${tid === preferred ? 'selected' : ''}>${tid}${badge}</option>`;
             })
             .join('');
@@ -260,7 +261,7 @@ class MetricsDashboard {
         const sel = document.getElementById('transect-select');
         if (sel && sel.value !== transectId) sel.value = transectId;
 
-        const tideFilter = document.getElementById('tide-filter-select')?.value || 'all';
+        const tideFilter = document.getElementById('tide-filter-select')?.value || 'msl_050m';
         const passFilter = obs => (tideFilter === 'msl_050m' ? Boolean(obs.in_msl_050m) : true);
 
         const psList = (prof.ps_observations || []).filter(passFilter);
@@ -291,50 +292,52 @@ class MetricsDashboard {
         lsList.forEach(r => { lsMap[r.sat_date] = r.x_raw_m ?? r.x_mhw_m; });
 
         if (this.transectProfileChart) {
+            this.transectProfileChart.options.scales.y.title.text =
+                tideFilter === 'msl_050m' ? 'Mid-Tide Beach Width (m)' : 'Raw Waterline Position (m)';
             this.transectProfileChart.data.labels = allDates;
             this.transectProfileChart.data.datasets = [
                 {
-                    label: tideFilter === 'msl_050m' ? '3D Scripps RTK (MSL)' : '3D Scripps RTK (MHW)',
+                    label: tideFilter === 'msl_050m' ? '3D GPS Walk (Mid-Tide)' : '3D GPS Walk (High-Tide Ref)',
                     data: allDates.map(d => rtkMap[d] ?? null),
-                    borderColor: '#d69e2e',
-                    backgroundColor: '#FFCC00',
-                    pointRadius: 5,
+                    borderColor: '#B45309',
+                    backgroundColor: '#FBBF24',
+                    pointRadius: 5.5,
                     borderWidth: 2.5,
                     spanGaps: true
                 },
                 {
-                    label: 'PlanetScope 3m (x_raw)',
+                    label: 'PlanetScope 3 m',
                     data: allDates.map(d => psMap[d] ?? null),
-                    borderColor: '#005A9C',
-                    backgroundColor: '#0077C4',
+                    borderColor: '#0072B2',
+                    backgroundColor: '#0072B2',
                     pointRadius: 4.5,
                     borderWidth: 2,
                     spanGaps: true
                 },
                 {
-                    label: 'Sentinel-2 10m (x_raw)',
+                    label: 'Sentinel-2 10 m',
                     data: allDates.map(d => s2Map[d] ?? null),
-                    borderColor: '#00b5d8',
-                    backgroundColor: '#00d2d3',
+                    borderColor: '#009E73',
+                    backgroundColor: '#009E73',
                     borderDash: [4, 3],
-                    pointRadius: 4,
+                    pointRadius: 4.2,
                     borderWidth: 2,
                     spanGaps: true
                 },
                 {
-                    label: 'Landsat 8/9 15m (x_raw)',
+                    label: 'Landsat 8/9 15 m',
                     data: allDates.map(d => lsMap[d] ?? null),
-                    borderColor: '#dd6b20',
-                    backgroundColor: '#ed8936',
+                    borderColor: '#D55E00',
+                    backgroundColor: '#D55E00',
                     borderDash: [2, 3],
-                    pointRadius: 4.5,
+                    pointRadius: 4.8,
                     borderWidth: 2,
                     spanGaps: true
                 },
                 {
-                    label: `USGS Baseline (x_ref = ${prof.usgs_ref_m ?? 'N/A'} m)`,
+                    label: `USGS Historical Avg (${prof.usgs_ref_m ?? 'N/A'} m)`,
                     data: allDates.map(() => prof.usgs_ref_m ?? null),
-                    borderColor: '#718096',
+                    borderColor: '#64748B',
                     borderDash: [6, 6],
                     pointRadius: 0,
                     borderWidth: 1.4,
@@ -356,19 +359,19 @@ class MetricsDashboard {
         const rtkTbody = document.getElementById('rtk-transect-tbody');
         if (rtkTbody) {
             if (!prof.rtk_surveys || prof.rtk_surveys.length === 0) {
-                rtkTbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#718096;">No direct 3D RTK-GPS Wheelie profile recorded on this transect (select CA_S017_T042, CA_S018_T001, or CA_S019_T001).</td></tr>`;
+                rtkTbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#4a5568;">No monthly 3D GPS walk on this profile — try <strong>CA_S018_T001</strong> (wide north sand) or <strong>CA_S017_T042</strong> (south rock-backed beach).</td></tr>`;
             } else {
                 const fmtCell = m => {
                     if (!m) return '—';
                     const err = m.res_direct_m !== null && m.res_direct_m !== undefined ? m.res_direct_m : m.res_mhw_m;
-                    const errTxt = err !== null && err !== undefined ? `${err > 0 ? '+' : ''}${err} m` : 'span';
+                    const errTxt = err !== null && err !== undefined ? `${err > 0 ? '+' : ''}${err} m` : 'out of span';
                     return `${m.x_raw_m} m <small>(${errTxt}, ${m.sat_date.slice(5)})</small>`;
                 };
                 rtkTbody.innerHTML = prof.rtk_surveys
                     .map(r => `
                         <tr>
                             <td><strong>${r.survey_date}</strong></td>
-                            <td><strong>${r.insitu_mhw_m ?? '—'} m</strong></td>
+                            <td><strong>${r.insitu_msl_m ?? r.insitu_mhw_m ?? '—'} m</strong></td>
                             <td>${r.n_points}</td>
                             <td>${fmtCell(r.ps_match)}</td>
                             <td>${fmtCell(r.s2_match)}</td>

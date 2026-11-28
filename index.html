@@ -46,7 +46,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
     
     <!-- UCSC Educational Stylesheet (Cache-Busted) -->
-    <link rel="stylesheet" href="css/styles.css?v=3.1.0" />
+    <link rel="stylesheet" href="css/styles.css?v=3.1.2" />
 </head>
 <body>
     
@@ -55,13 +55,16 @@
         <div class="header-branding">
             <img src="assets/logo.png" alt="UCSC Coastal Systems" class="header-logo" onerror="this.style.display='none'">
             <div class="header-title-box">
-                <h1>GIST 250 — Automated Multi-Sensor Coastal Waterline Geoportal (v3.1)</h1>
-                <p>General GEE + Python Method &bull; Validated at Oceanside, CA (Wide Sand + Armored Reach) &bull; Direct 3D RTK at z_water &amp; Near-MSL Ops</p>
+                <h1>GIST 250 — Mapping Coastlines Automatically From Space (v3.1)</h1>
+                <p>Works on Any Coast &bull; Tested at Oceanside, CA (Wide Sand + Rock Wall) &bull; Checked vs. 3D GPS Walks &amp; Mid-Tide Tracking</p>
             </div>
         </div>
-        <div class="header-badge">
-            <span class="live-indicator"></span>
-            <span>PS (3m) &bull; S2 (10m) &bull; Landsat (15/30m) &bull; 3D Scripps RTK</span>
+        <div class="header-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="header-badge">
+                <span class="live-indicator"></span>
+                <span>PlanetScope 3m &bull; Sentinel-2 10m &bull; Landsat 15/30m &bull; 3D GPS</span>
+            </div>
+            <button type="button" class="desktop-collapse-btn" id="desktop-sidebar-toggle" title="Collapse or expand right lab panel for full-screen map">◨ Full Map</button>
         </div>
     </header>
     
@@ -73,29 +76,30 @@
         <div id="map-wrapper">
             <div id="map"></div>
             
-            <!-- Floating Quick Step Bar on Map -->
-            <div class="map-step-bar">
-                <span class="step-bar-label">Map Step Product:</span>
-                <button class="quick-step-btn" data-step="1" title="Step 1: Acquire + UDM2 Screen">1. Screen</button>
-                <button class="quick-step-btn" data-step="2" title="Step 2: AROSICS Local Co-registration">2. Coreg</button>
-                <button class="quick-step-btn" data-step="3" title="Step 3: Landsat/USGS Ref & ±50m Buffer">3. Buffer/Ref</button>
-                <button class="quick-step-btn" data-step="4" title="Step 4: Sub-pixel Raw Waterline">4. Waterline</button>
-                <button class="quick-step-btn" data-step="5" title="Step 5: Slope-Free Near-MSL Filter vs. Low-Tide Slope Artifact">5. Near-MSL Ops</button>
-                <button class="quick-step-btn active" data-step="6" title="Step 6: Direct 3D RTK-GPS Validation at z_water">6. Direct RTK</button>
-                <button class="quick-step-btn" data-step="7" title="Step 7: El Niño Storm Excursion">7. Change</button>
-                <button class="quick-step-btn" data-step="8" title="Step 8: Coastal Hazard Hotspots">8. Hotspots</button>
-            </div>
+            <!-- Collision-Proof Stacked Top HUD (Steps + Satellite Basemap Switcher) -->
+            <div class="map-top-hud">
+                <div class="map-step-bar">
+                    <span class="step-bar-label">Workflow Step:</span>
+                    <button class="quick-step-btn" data-step="1" title="Step 1: Clip & Screen in Google Earth Engine">1. Cloud Clip</button>
+                    <button class="quick-step-btn" data-step="2" title="Step 2: Lock CubeSats to Fixed City Streets (15 cm)">2. Street Lock</button>
+                    <button class="quick-step-btn" data-step="3" title="Step 3: Separate Sand, Dark Rock & City Roofs">3. Sand vs Rock</button>
+                    <button class="quick-step-btn" data-step="4" title="Step 4: Trace Smooth Waterlines Across 3 Fleets">4. Waterline</button>
+                    <button class="quick-step-btn" data-step="5" title="Step 5: Keep Mid-Tide Photos (~1/Week) vs. Old Slope Guess">5. Mid-Tide</button>
+                    <button class="quick-step-btn active" data-step="6" title="Step 6: Check Directly Against 3D GPS Beach Walks">6. GPS Check</button>
+                    <button class="quick-step-btn" data-step="7" title="Step 7: Track 2023–24 El Niño Beach Loss Together">7. El Niño</button>
+                    <button class="quick-step-btn" data-step="8" title="Step 8: Narrow Rock-Wall Hotspots & Capstone Next Step">8. Hotspots</button>
+                </div>
 
-            <!-- Floating Satellite Sensor & AROSICS Co-Registration Basemap Bar -->
-            <div class="map-sat-bar" id="map-sat-bar">
-                <span class="sat-bar-label">🛰️ Sensor Imagery:</span>
-                <button class="sat-overlay-btn active" data-sat="none" title="Show High-Resolution Esri Aerial Basemap Only">🗺️ Esri Aerial</button>
-                <button class="sat-overlay-btn" data-sat="ps_visible_full" title="Full Unprocessed PlanetScope 3m Visible-Spectrum Scene">🛰️ Planet 3m (Full Visible Scene)</button>
-                <button class="sat-overlay-btn" data-sat="landsat_30m" title="Full Unprocessed Landsat 8/9 30m Visible-Spectrum Scene">🛰️ Landsat 30m (Full Visible Scene)</button>
-                <button class="sat-overlay-btn" data-sat="s2_ref" title="Full Unprocessed Sentinel-2 10m Visible-Spectrum Reference Scene">🛰️ Sentinel-2 10m (Full Scene)</button>
-                <button class="sat-overlay-btn" data-sat="ps_aligned" title="PlanetScope 3m Coastal ROI Chip After Local AROSICS Co-Registration">🎯 PS 3m ROI (AROSICS Aligned)</button>
-                <button class="sat-overlay-btn" data-sat="ps_raw" title="PlanetScope 3m Coastal ROI Chip Before AROSICS Alignment (Raw Sensor Jitter)">⚠️ PS 3m ROI (Before AROSICS)</button>
-                <span class="sat-date-badge" id="sat-date-badge">📅 Scene: PS 2024-02-10 | S2 2024-02-12 | L8/9 2024-02-22</span>
+                <div class="map-sat-bar" id="map-sat-bar">
+                    <span class="sat-bar-label">🛰️ Camera View:</span>
+                    <button class="sat-overlay-btn active" data-sat="none" title="Show High-Resolution Esri Aerial Photo">🗺️ Aerial Photo</button>
+                    <button class="sat-overlay-btn" data-sat="ps_visible_full" title="PlanetScope 3 m Car-Lane Pixels (Full Scene)">🛰️ Planet 3m (Car-Lane)</button>
+                    <button class="sat-overlay-btn" data-sat="s2_ref" title="Sentinel-2 10 m Public Satellite">🛰️ Sentinel-2 10m</button>
+                    <button class="sat-overlay-btn" data-sat="landsat_30m" title="Landsat 30 m Basketball-Court Pixels">🛰️ Landsat 30m (Court-Size)</button>
+                    <button class="sat-overlay-btn" data-sat="ps_aligned" title="PlanetScope 3 m Beach Strip After 15 cm Street Lock">🎯 PS 3m (15cm Street-Locked)</button>
+                    <button class="sat-overlay-btn" data-sat="ps_raw" title="PlanetScope 3 m Beach Strip Before Street Lock (Raw Camera Wobble)">⚠️ PS 3m (Raw Wobble)</button>
+                    <span class="sat-date-badge" id="sat-date-badge">📅 Scene: PS 2024-02-10 | S2 2024-02-12 | L8/9 2024-02-22</span>
+                </div>
             </div>
 
             <!-- Floating Active Geographical Product Banner & Legend -->
@@ -223,57 +227,57 @@
 
             <!-- TAB 3: Scripps RTK-GPS Ground Truth & Transect Inspector -->
             <div class="tab-pane" id="tab-rtk">
-                <h3>📍 3D Scripps RTK-GPS &amp; Multi-Sensor Inspector</h3>
-                <p class="pane-subtitle">Select any USGS transect (or click on map) to inspect raw multi-sensor waterlines (PS 3 m, S2 10 m, Landsat 15 m), Near-MSL ±0.50 m operational passes, and 3D Scripps RTK-GPS profiles at z_water.</p>
+                <h3>📍 Beach Timeline &amp; 3D GPS Walk Inspector</h3>
+                <p class="pane-subtitle">Pick any beach profile (or click a line on the map) to see how PlanetScope (3 m), Sentinel-2 (10 m), and Landsat (15 m) work together over time to track El Niño beach loss alongside monthly 3D GPS walks.</p>
 
                 <div class="inspector-controls" style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
                     <div style="flex:1; min-width:160px;">
-                        <label for="transect-select"><strong>USGS Transect:</strong></label>
+                        <label for="transect-select"><strong>Beach Profile:</strong></label>
                         <select id="transect-select"></select>
                     </div>
                     <div style="flex:1; min-width:175px;">
-                        <label for="tide-filter-select"><strong>Operational Tide Filter:</strong></label>
+                        <label for="tide-filter-select"><strong>Tide Selection:</strong></label>
                         <select id="tide-filter-select">
-                            <option value="all" selected>All Winter Passes (49 Dates)</option>
-                            <option value="msl_050m">Near-MSL ±0.50 m (27 Slope-Free Dates)</option>
+                            <option value="msl_050m" selected>Mid-Tide ±0.5m (27 Dates · ~1/Wk · Recommended)</option>
+                            <option value="all">All Passes (49 Dates · Includes Extreme Tides)</option>
                         </select>
                     </div>
                 </div>
 
                 <div class="metrics-summary-chips three-col">
                     <div class="metric-chip">
-                        <div class="value" id="inspector-xref">52.6 m</div>
-                        <div class="label">Landsat/USGS Baseline</div>
+                        <div class="value" id="inspector-xref">42.8 m</div>
+                        <div class="label">USGS Historical Avg</div>
                     </div>
                     <div class="metric-chip">
-                        <div class="value" id="inspector-slope">tan β = 0.0550</div>
-                        <div class="label">Diag. Slope (P2 Audit)</div>
+                        <div class="value" id="inspector-slope">tan β = 0.042</div>
+                        <div class="label">Capstone Slope Ref</div>
                     </div>
                     <div class="metric-chip">
-                        <div class="value" id="inspector-excursion">9.3 m</div>
-                        <div class="label">USGS Seasonal Swing</div>
+                        <div class="value" id="inspector-excursion">29.8 m</div>
+                        <div class="label">Historical Swing</div>
                     </div>
                 </div>
 
                 <!-- Chart: Selected Transect Time Series -->
                 <div class="chart-container" style="height: 225px;">
-                    <h4>Cross-Shore Waterline Position x_raw &amp; 3D RTK Truth (m from Origin)</h4>
+                    <h4>How the Three Satellites Track Beach Width Over Time vs. 3D GPS (m)</h4>
                     <canvas id="transect-profile-chart"></canvas>
                 </div>
 
                 <!-- Table: In-Situ RTK Measurements & Satellite Residuals -->
                 <div class="table-card">
-                    <h4>3D Scripps RTK-GPS Direct Validation at z_water (Zero Slope Bias)</h4>
+                    <h4>Monthly 3D GPS Beach Walks &amp; Direct Satellite Matches (Zero Slope Math)</h4>
                     <div class="table-scroll">
                         <table class="data-table">
                             <thead>
                                 <tr>
-                                    <th>RTK Survey</th>
-                                    <th>RTK MHW</th>
+                                    <th>GPS Walk</th>
+                                    <th>GPS Mid-Tide</th>
                                     <th>3D Pts</th>
-                                    <th>PS 3m (Δx_z)</th>
-                                    <th>S2 10m (Δx_z)</th>
-                                    <th>LS 15m (Δx_z)</th>
+                                    <th>PS 3m (Error)</th>
+                                    <th>S2 10m (Error)</th>
+                                    <th>LS 15m (Error)</th>
                                 </tr>
                             </thead>
                             <tbody id="rtk-transect-tbody"></tbody>
@@ -284,23 +288,22 @@
                 <!-- Embedded QA & Validation Figures -->
                 <div class="table-card">
                     <div class="fig-header">
-                        <h4>Nature Edition Validation &amp; Architecture Figures (v3.1)</h4>
+                        <h4>Story Figures: El Niño Timeline, Accuracy &amp; Workflow (v3.1)</h4>
                         <select id="qa-figure-select">
-                            <option value="fig5_multisensor_direct_vs_mhw_and_msl_nature.png" data-caption="Fig. 5 (v3.1): Direct validation at overpass z_water proves 3.92 m near-MSL and 6.07 m ≤72 h PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) & Landsat (15.10 m), while Near-MSL ±0.50m filtering keeps 27 dates (−45% spread, zero slope).">1. Fig. 5 (v3.1): Direct z_water Validation vs. MHW &amp; Near-MSL Ops</option>
-                            <option value="fig4_multisensor_v3_1_architecture_nature.png" data-caption="Fig. 4 (v3.1): 4-stage GIST 250 multi-sensor pipeline (GEE ingestion → 0.05 px alignment & 2D waterlines → direct 3D RTK validation at z_water → Near-MSL exploitation & handoff to Capstone beach-slope physics).">2. Fig. 4 (v3.1): GIST 250 Multi-Sensor Pipeline &amp; Capstone Handoff</option>
-                            <option value="fig_step2_coreg_planet_s2_landsat.png" data-caption="Oceanside Pier & Seawall: Landsat 30m vs. Sentinel-2 10m vs. PlanetScope 3m + Step 2 Local Co-Registration (|dr| = 1.83 m median shift).">3. Multi-Sensor Riprap &amp; Co-Registration Comparison</option>
-                            <option value="fig_arosics_shift_vectors.png" data-caption="Step 2 Sub-Pixel Co-Registration across 26/26 PlanetScope 3 m strips locked to Sentinel-2 Band 4 (0.05 px urban NCC = 0.941).">4. Sub-Pixel Co-Registration Shift Vectors</option>
-                            <option value="oceanside_multisensor_events_v4_timeseries.png" data-caption="Multi-Sensor Storm Retreat & Recovery Time Series with CDIP 045 Significant Wave Height (Hs).">5. El Niño Storm Events + CDIP 045 Waves</option>
-                            <option value="qa_profiles_20240209.png" data-caption="3D Scripps RTK-GPS cross-shore elevation profiles (NAVD88) on Feb 9, 2024.">6. 3D Scripps RTK Profiles — Feb 9, 2024</option>
-                            <option value="qa_profiles_20240405.png" data-caption="3D Scripps RTK-GPS cross-shore elevation profiles (NAVD88) on Apr 5, 2024 (Sub-MLLW rescue window).">7. 3D Scripps RTK Profiles — Apr 5, 2024</option>
-                            <option value="qa_profiles_20231126.png" data-caption="3D Scripps RTK-GPS cross-shore elevation profiles (NAVD88) on Nov 26, 2023.">8. 3D Scripps RTK Profiles — Nov 26, 2023</option>
+                            <option value="fig6_multisensor_complementarity_elnino_timeline.png" data-caption="Fig. 6 (Slide 6): Keeping mid-tide photos (±0.5 m of Mean Sea Level) across PlanetScope (3 m), Sentinel-2 (10 m), and Landsat (15 m) yields 27 shorelines (~1/week) that catch ~30 m of El Niño beach loss weeks before monthly GPS walks — with zero beach-slope math.">1. Fig. 6 (Slide 6): 3 Satellites Tracking El Niño Over Time</option>
+                            <option value="fig5_multisensor_direct_vs_mhw_and_msl_nature.png" data-caption="Fig. 5 (Slide 5): Checking directly at the photo's real water height proves 3.92 m mid-tide (~1 car length) and 6.07 m overall accuracy on 3-m PlanetScope (dropping Apr 02 low-tide error from 36.4 m to 8.95 m).">2. Fig. 5 (Slide 5): Real Water-Height Check vs. Old Slope Guess</option>
+                            <option value="fig4_multisensor_v3_1_architecture_nature.png" data-caption="Fig. 4 (Slide 3): 4-stage GIST 250 workflow (cloud clips → 15 cm street lock & ML → direct 3D GPS check → mid-tide tracking & handoff to Capstone sandbar physics).">3. Fig. 4 (Slide 3): Simple Workflow &amp; Bridge to Capstone</option>
+                            <option value="fig_step2_coreg_planet_s2_landsat.png" data-caption="Slide 2 Zoom: Basketball-court pixels (Landsat 30 m) vs. Sentinel-2 (10 m) vs. car-lane pixels (PlanetScope 3 m) on narrow rock-backed sand.">4. Slide 2: Basketball-Court vs. Car-Lane Pixels</option>
+                            <option value="fig_arosics_shift_vectors.png" data-caption="Step 2 Street Lock: All 26 clear PlanetScope 3-m passes locked onto fixed city streets within 15 cm (~1.8 m camera wobble removed).">5. Step 2: 15-cm Street-Lock Alignment Vectors</option>
+                            <option value="qa_profiles_20240209.png" data-caption="3D Scripps GPS beach walks (elevation vs. distance) on Feb 9, 2024.">6. 3D GPS Beach Profiles — Feb 9, 2024</option>
+                            <option value="qa_profiles_20240405.png" data-caption="3D Scripps GPS beach walks on Apr 5, 2024 (showing the flat low-tide sandbar).">7. 3D GPS Beach Profiles — Apr 5, 2024</option>
                         </select>
                     </div>
                     <div class="qa-figure-box">
-                        <a id="qa-figure-link" href="assets/figures/fig5_multisensor_direct_vs_mhw_and_msl_nature.png" target="_blank" rel="noopener">
-                            <img id="qa-figure-img" src="assets/figures/fig5_multisensor_direct_vs_mhw_and_msl_nature.png" alt="Validation QA Figure" />
+                        <a id="qa-figure-link" href="assets/figures/fig6_multisensor_complementarity_elnino_timeline.png" target="_blank" rel="noopener">
+                            <img id="qa-figure-img" src="assets/figures/fig6_multisensor_complementarity_elnino_timeline.png" alt="El Niño Multi-Sensor Timeline Figure" />
                         </a>
-                        <p id="qa-figure-caption">Fig. 5 (v3.1): Direct validation at overpass z_water proves 3.92 m near-MSL and 6.07 m ≤72 h PlanetScope 3m RMSE (8.95 m vs. 36.42 m MHW on sub-MLLW Apr 02 pass), beating Sentinel-2 (10.90 m) &amp; Landsat (15.10 m), while Near-MSL ±0.50m filtering keeps 27 dates (−45% spread, zero slope).</p>
+                        <p id="qa-figure-caption">Fig. 6 (Slide 6): Keeping mid-tide photos (±0.5 m of Mean Sea Level) across PlanetScope (3 m), Sentinel-2 (10 m), and Landsat (15 m) yields 27 shorelines (~1/week) that catch ~30 m of El Niño beach loss weeks before monthly GPS walks — with zero beach-slope math.</p>
                     </div>
                 </div>
             </div>
@@ -308,8 +311,8 @@
             <!-- Export & Refresh Footer inside Sidebar -->
             <div class="download-section">
                 <div class="download-buttons">
-                    <button class="btn btn-sm" id="refresh-data">🔄 Reload Products</button>
-                    <button class="btn btn-sm" id="download-geojson">💾 Export Active Step GeoJSON</button>
+                    <button class="btn btn-sm" id="refresh-data">🔄 Reload Layers</button>
+                    <button class="btn btn-sm" id="download-geojson">💾 Export Map GeoJSON</button>
                     <button class="btn btn-sm btn-secondary" id="download-csv">📊 Export Validation CSV</button>
                 </div>
             </div>
@@ -318,18 +321,18 @@
     
     <!-- Footer -->
     <footer class="footer">
-        <p><strong>&copy; 2026 GIST 250 Automated Multi-Sensor Coastal Waterline Geoportal (Modelo v3.1) | UCSC</strong> &bull; Author: <a href="https://github.com/jnrojasc" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">James Rojas (jnrojasc)</a></p>
-        <p>General GEE + Python Pipeline Validated at Oceanside, CA: PlanetScope SR (3m), Sentinel-2 (10m), Landsat 8/9 (15/30m) &amp; 3D Scripps RTK-GPS &bull; Updated: <span id="last-update">Loading...</span></p>
+        <p><strong>&copy; 2026 GIST 250 — Mapping Coastlines From Space (Modelo v3.1) | UCSC</strong> &bull; Author: <a href="https://github.com/jnrojasc" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">James Rojas (jnrojasc)</a></p>
+        <p>PlanetScope (3 m), Sentinel-2 (10 m), Landsat 8/9 (15/30 m) &amp; 3D Scripps GPS Walks &bull; Updated: <span id="last-update">Loading...</span></p>
     </footer>
     
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     
     <!-- Modular Application Scripts with Cache-Busting Version Query Strings -->
-    <script src="js/pipeline-explainer.js?v=3.1.1"></script>
-    <script src="js/metrics.js?v=3.1.1"></script>
-    <script src="js/map.js?v=3.1.1"></script>
-    <script src="js/data-fetcher.js?v=3.1.1"></script>
-    <script src="js/main.js?v=3.1.1"></script>
+    <script src="js/pipeline-explainer.js?v=3.1.2"></script>
+    <script src="js/metrics.js?v=3.1.2"></script>
+    <script src="js/map.js?v=3.1.2"></script>
+    <script src="js/data-fetcher.js?v=3.1.2"></script>
+    <script src="js/main.js?v=3.1.2"></script>
 </body>
 </html>

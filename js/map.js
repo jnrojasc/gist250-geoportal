@@ -87,17 +87,33 @@ class GeoportalMap {
         };
 
         const overlayMaps = {
-            '📏 USGS Baseline Transects (55)': this.baseTransectsLayer,
-            '🎯 Active Step Geographical Product': this.activeProductGroup,
-            '🛰️ PlanetScope 3m (Full Visible Scene — Dynamic Date)': this.satOverlays.ps_visible_full,
-            '🛰️ Landsat 8/9 30m (Full Visible Scene — Dynamic Date)': this.satOverlays.landsat_30m,
-            '🛰️ Sentinel-2 10m (Full Visible Scene — Dynamic Date)': this.satOverlays.s2_ref,
-            '🎯 PlanetScope 3m ROI Chip (AROSICS Aligned — Dynamic Date)': this.satOverlays.ps_aligned,
-            '⚠️ PlanetScope 3m ROI Chip (Before AROSICS Jitter — Dynamic Date)': this.satOverlays.ps_raw
+            '📏 53 Beach Profiles (USGS)': this.baseTransectsLayer,
+            '🎯 Active Workflow Map Layer': this.activeProductGroup,
+            '🛰️ PlanetScope 3 m (Car-Lane Pixels — Dynamic Date)': this.satOverlays.ps_visible_full,
+            '🛰️ Landsat 8/9 30 m (Basketball-Court Pixels — Dynamic Date)': this.satOverlays.landsat_30m,
+            '🛰️ Sentinel-2 10 m (5-Day Public — Dynamic Date)': this.satOverlays.s2_ref,
+            '🎯 PlanetScope 3 m Strip (15 cm Street-Locked)': this.satOverlays.ps_aligned,
+            '⚠️ PlanetScope 3 m Strip (Raw Orbit Wobble)': this.satOverlays.ps_raw
         };
 
         L.control.layers(baseMaps, overlayMaps, { position: 'topleft' }).addTo(this.map);
         L.control.scale({ imperial: true, metric: true, position: 'bottomleft' }).addTo(this.map);
+
+        // Reset Study Extent button (Roth / Shneiderman overview-first ergonomics)
+        const resetCtrl = L.control({ position: 'topleft' });
+        resetCtrl.onAdd = () => {
+            const btn = L.DomUtil.create('button', 'leaflet-bar map-reset-btn');
+            btn.type = 'button';
+            btn.title = 'Reset map to full 3.9 km Oceanside study coast';
+            btn.setAttribute('aria-label', 'Reset map extent');
+            btn.innerHTML = '⌂';
+            L.DomEvent.disableClickPropagation(btn);
+            btn.addEventListener('click', () => {
+                this.map.setView(this.center, this.zoom);
+            });
+            return btn;
+        };
+        resetCtrl.addTo(this.map);
 
         // Bind floating Satellite Imagery Switcher bar buttons
         document.querySelectorAll('.sat-overlay-btn').forEach(btn => {
@@ -200,23 +216,23 @@ class GeoportalMap {
         let legendHtml = '';
 
         if (stepNum === 1) {
-            // Step 1: ROI Footprint + UDM2 Cloud Screening Zone
+            // Step 1: Cloud-Clipped Study Strip + Cloud Screening Zone (Okabe-Ito CUD-safe)
             if (allData.beachPolygons) {
                 const roiLayer = L.geoJSON(allData.beachPolygons, {
                     style: {
-                        color: '#0077C4',
+                        color: '#56B4E9',
                         weight: 3,
-                        fillColor: '#005A9C',
-                        fillOpacity: 0.25
+                        fillColor: '#0072B2',
+                        fillOpacity: 0.24
                     },
                     onEachFeature: (f, l) => {
                         l.bindPopup(`
-                            <div class="popup-title">🛰️ Step 1: Oceanside Cloud-Clipped ROI</div>
-                            <div class="popup-row"><span class="prop-name">Area:</span><span class="prop-val">2.20 km² (55 USGS Transects)</span></div>
-                            <div class="popup-row"><span class="prop-name">UDM2 Gate:</span><span class="prop-val">Clear ≥ 85%, Coverage ≥ 90%</span></div>
-                            <div class="popup-row"><span class="prop-name">PlanetScope Usable:</span><span class="prop-val">62 scenes (7–12 days/mo)</span></div>
-                            <div class="popup-row"><span class="prop-name">Sentinel-2 Usable:</span><span class="prop-val">26 scenes (3–5 days/mo)</span></div>
-                            <div class="popup-row"><span class="prop-name">Landsat 8/9 Usable:</span><span class="prop-val">~7 scenes (1–2 days/mo)</span></div>
+                            <div class="popup-title">🛰️ Step 1: Cloud-Clipped Study Strip</div>
+                            <div class="popup-row"><span class="prop-name">Area:</span><span class="prop-val">2.20 km² (53 Beach Profiles)</span></div>
+                            <div class="popup-row"><span class="prop-name">PlanetScope (3 m):</span><span class="prop-val">26 clear strips (24 dates)</span></div>
+                            <div class="popup-row"><span class="prop-name">Sentinel-2 (10 m):</span><span class="prop-val">25 clear dates (~3.6/mo)</span></div>
+                            <div class="popup-row"><span class="prop-name">Landsat 8/9 (15/30 m):</span><span class="prop-val">10 clear dates (~1.4/mo)</span></div>
+                            <div class="popup-row"><span class="prop-name">Combined Clear Views:</span><span class="prop-val">49 unique dates (~7/mo)</span></div>
                         `);
                     }
                 });
@@ -225,32 +241,30 @@ class GeoportalMap {
             if (allData.cloudMask) {
                 const maskLayer = L.geoJSON(allData.cloudMask, {
                     style: {
-                        color: '#dc3545',
+                        color: '#E69F00',
                         weight: 2,
                         dashArray: '5,5',
-                        fillColor: '#dc3545',
-                        fillOpacity: 0.15
+                        fillColor: '#E69F00',
+                        fillOpacity: 0.14
                     },
                     onEachFeature: (f, l) => {
                         l.bindPopup(`
-                            <div class="popup-title">☁️ Marine Layer Screening Audit Zone</div>
-                            <div class="popup-row"><span class="prop-name">Audit Accuracy:</span><span class="prop-val">100% (40/40 scenes)</span></div>
-                            <div class="popup-row"><span class="prop-name">True Positives:</span><span class="prop-val">26 usable / 14 rejected</span></div>
+                            <div class="popup-title">☁️ Coastal Cloud &amp; Fog Check Zone</div>
+                            <div class="popup-row"><span class="prop-name">Screening Match:</span><span class="prop-val">100% (40/40 checked scenes)</span></div>
+                            <div class="popup-row"><span class="prop-name">Extra Quota Spent:</span><span class="prop-val">0 km² (Clipped in GEE)</span></div>
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(maskLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#0077C4;border:1px solid #fff"></i> Oceanside ROI Chip (2.20 km²)</span>
-                <span class="legend-item"><i style="background:rgba(220,53,69,0.5);border:1px dashed #dc3545"></i> UDM2 Marine Layer Audit Zone</span>
+                <span class="legend-item"><i style="background:#0072B2;border:1px solid #56B4E9"></i> 2.20 km² Cloud-Clipped Strip (53 Profiles)</span>
+                <span class="legend-item"><i style="background:rgba(230,159,0,0.4);border:1px dashed #E69F00"></i> Marine Fog Screening Zone</span>
             `;
         } else if (stepNum === 2) {
-            // Automatically display PlanetScope 3m (AROSICS Aligned) when entering Step 2 if no sat overlay active
             if (this.currentSatKey === 'none') {
                 this.setSatelliteOverlay('ps_aligned');
             }
-            // Step 2: AROSICS Local Co-registration Tie-Point Vectors
             if (allData.step2Coreg) {
                 const coregLayer = L.geoJSON(allData.step2Coreg, {
                     style: {
@@ -263,17 +277,16 @@ class GeoportalMap {
                         const c0 = f.geometry.coordinates[0];
                         const ptMarker = L.circleMarker([c0[1], c0[0]], {
                             radius: 5,
-                            fillColor: '#005A9C',
+                            fillColor: '#0072B2',
                             color: '#FFCC00',
                             weight: 2,
                             fillOpacity: 1
                         });
                         const popup = `
-                            <div class="popup-title">🎯 Step 2: AROSICS Tie-Point ${p.id}</div>
-                            <div class="popup-row"><span class="prop-name">Anchor:</span><span class="prop-val">${p.feature_type}</span></div>
-                            <div class="popup-row"><span class="prop-name">Local Shift (dx, dy):</span><span class="prop-val">(${p.dx_m} m, ${p.dy_m} m)</span></div>
-                            <div class="popup-row"><span class="prop-name">Shift Magnitude:</span><span class="prop-val">${p.shift_m} m (${p.shift_px} px)</span></div>
-                            <div class="popup-row"><span class="prop-name">Post-Coreg SSIM:</span><span class="prop-val">${p.ssim_after}</span></div>
+                            <div class="popup-title">🎯 Step 2: Street-Lock Anchor ${p.id}</div>
+                            <div class="popup-row"><span class="prop-name">Fixed Landmark:</span><span class="prop-val">${p.feature_type}</span></div>
+                            <div class="popup-row"><span class="prop-name">Wobble Removed:</span><span class="prop-val">${p.shift_m} m (${p.dx_m} m, ${p.dy_m} m)</span></div>
+                            <div class="popup-row"><span class="prop-name">Lock Precision:</span><span class="prop-val">15 cm (0.05 px to Sentinel-2)</span></div>
                         `;
                         l.bindPopup(popup);
                         ptMarker.bindPopup(popup);
@@ -283,21 +296,20 @@ class GeoportalMap {
                 this.activeProductGroup.addLayer(coregLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#005A9C;border:2px solid #FFCC00;border-radius:50%"></i> Back-Beach Tie Point</span>
-                <span class="legend-item"><i style="background:#FFCC00;height:3px"></i> Local Shift Vector (25× magnified)</span>
+                <span class="legend-item"><i style="background:#0072B2;border:2px solid #FFCC00;border-radius:50%"></i> Fixed Street / Roof Anchor</span>
+                <span class="legend-item"><i style="background:#FFCC00;height:3px"></i> Camera Wobble Removed (25× zoom)</span>
             `;
         } else if (stepNum === 3) {
-            // Step 3: CoastSat ±50m Reference Buffer & Landsat/USGS Mean Shoreline (x_ref)
             if (allData.step3RefBuffer) {
                 const bufLayer = L.geoJSON(allData.step3RefBuffer, {
                     filter: f => f.properties.layer_type !== 'landsat_usgs_ref_point',
                     style: f => {
                         if (f.properties.layer_type === 'buffer_corridor') {
                             return {
-                                color: '#28a745',
-                                weight: 1.5,
+                                color: '#56B4E9',
+                                weight: 1.8,
                                 dashArray: '4,4',
-                                fillColor: '#28a745',
+                                fillColor: '#009E73',
                                 fillOpacity: 0.22
                             };
                         }
@@ -311,16 +323,16 @@ class GeoportalMap {
                         const p = f.properties;
                         l.bindPopup(`
                             <div class="popup-title">🛡️ Step 3: ${p.name}</div>
-                            <div class="popup-row"><span class="prop-name">Method:</span><span class="prop-val">${p.index || p.sensor}</span></div>
-                            <p style="margin:6px 0 0;font-size:0.8rem;color:#4a5568;">${p.description}</p>
+                            <div class="popup-row"><span class="prop-name">City/Rock Split:</span><span class="prop-val">96.0% Accuracy (0.935 F1)</span></div>
+                            <p style="margin:6px 0 0;font-size:0.8rem;color:#4a5568;">Separates bright rooftops and dark granite boulders from beach sand inside the ±50 m coastal ribbon.</p>
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(bufLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:rgba(40,167,69,0.35);border:1px dashed #28a745"></i> ±50 m Active Foreshore Corridor</span>
-                <span class="legend-item"><i style="background:#FFCC00;height:3px"></i> Historical Landsat/USGS Baseline (x_ref)</span>
+                <span class="legend-item"><i style="background:rgba(0,158,115,0.35);border:1px dashed #56B4E9"></i> ±50 m Beach Search Corridor</span>
+                <span class="legend-item"><i style="background:#FFCC00;height:3px"></i> Historical USGS Baseline</span>
             `;
         } else if (stepNum === 4) {
             // Step 4: Instantaneous Sub-Pixel Waterlines (x_raw) across PS 3m, S2 10m, Landsat 15m
@@ -443,6 +455,18 @@ class GeoportalMap {
             }
             if (allData.step6RtkValidation) {
                 const targetDate = this.currentSurveyDate || '2024-02-09';
+                // Dark halo casing under shoreline lines so lines pop over bright surf foam & sand
+                const haloLayer = L.geoJSON(allData.step6RtkValidation, {
+                    filter: f => {
+                        const gType = f.geometry?.type || '';
+                        if (!gType.includes('Line')) return false;
+                        return targetDate === 'ALL' ? true : f.properties.survey_date === targetDate;
+                    },
+                    style: { color: '#0b1e36', weight: 6.0, opacity: 0.65 },
+                    interactive: false
+                });
+                this.activeProductGroup.addLayer(haloLayer);
+
                 const valLayer = L.geoJSON(allData.step6RtkValidation, {
                     filter: f => {
                         if (targetDate === 'ALL') return true;
@@ -450,25 +474,25 @@ class GeoportalMap {
                     },
                     style: f => {
                         const grp = f.properties.layer_group;
-                        if (grp === 'rtk_gps_line') return { color: '#FFCC00', weight: 3.5, opacity: 0.95 };
-                        if (grp === 'planetscope_mhw_line') return { color: '#0077C4', weight: 3, opacity: 0.95 };
-                        if (grp === 'sentinel2_mhw_line') return { color: '#00d2d3', weight: 2.5, dashArray: '5,4', opacity: 0.9 };
-                        if (grp === 'landsat_mhw_line') return { color: '#ed8936', weight: 2.2, dashArray: '2,4', opacity: 0.9 };
+                        if (grp === 'rtk_gps_line') return { color: '#FFCC00', weight: 3.6, opacity: 0.98 };
+                        if (grp === 'planetscope_mhw_line') return { color: '#56B4E9', weight: 3.2, opacity: 0.96 };
+                        if (grp === 'sentinel2_mhw_line') return { color: '#009E73', weight: 2.8, dashArray: '5,4', opacity: 0.94 };
+                        if (grp === 'landsat_mhw_line') return { color: '#D55E00', weight: 2.5, dashArray: '2,4', opacity: 0.94 };
                         return { color: '#fff', weight: 2 };
                     },
                     pointToLayer: (f, latlng) => {
                         const grp = f.properties.layer_group;
                         let fill = '#FFCC00';
                         let radius = 5.5;
-                        if (grp === 'planetscope_mhw') { fill = '#0077C4'; radius = 4.5; }
-                        else if (grp === 'sentinel2_mhw') { fill = '#00d2d3'; radius = 4.2; }
-                        else if (grp === 'landsat_mhw') { fill = '#ed8936'; radius = 4.0; }
+                        if (grp === 'planetscope_mhw') { fill = '#0072B2'; radius = 4.6; }
+                        else if (grp === 'sentinel2_mhw') { fill = '#009E73'; radius = 4.3; }
+                        else if (grp === 'landsat_mhw') { fill = '#D55E00'; radius = 4.2; }
                         return L.circleMarker(latlng, {
                             radius,
                             fillColor: fill,
-                            color: '#1a202c',
-                            weight: 1.2,
-                            fillOpacity: 0.95
+                            color: '#0b1e36',
+                            weight: 1.5,
+                            fillOpacity: 0.96
                         });
                     },
                     onEachFeature: (f, l) => {
@@ -493,22 +517,27 @@ class GeoportalMap {
                 this.activeProductGroup.addLayer(valLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#FFCC00;border:1px solid #000;border-radius:50%"></i> 3D Scripps RTK (z_water)</span>
-                <span class="legend-item"><i style="background:#0077C4;border-radius:50%"></i> PlanetScope 3m</span>
-                <span class="legend-item"><i style="background:#00d2d3;border-radius:50%"></i> Sentinel-2 10m</span>
-                <span class="legend-item"><i style="background:#ed8936;border-radius:50%"></i> Landsat 8/9 15m</span>
+                <span class="legend-item"><i style="background:#FFCC00;border:1px solid #000;border-radius:50%"></i> 3D GPS Walk (Water Height)</span>
+                <span class="legend-item"><i style="background:#0072B2;border-radius:50%"></i> PlanetScope 3 m</span>
+                <span class="legend-item"><i style="background:#009E73;border-radius:50%"></i> Sentinel-2 10 m</span>
+                <span class="legend-item"><i style="background:#D55E00;border-radius:50%"></i> Landsat 8/9 15 m</span>
             `;
         } else if (stepNum === 7) {
-            // Step 7: Change Rates & Storm Excursion Choropleth
+            // Step 7: Okabe-Ito Colorblind-Safe El Niño Beach Swing Choropleth (Zero red-green stoplight!)
             if (allData.step7ChangeRates) {
+                const halo7 = L.geoJSON(allData.step7ChangeRates, {
+                    style: { color: '#0b1e36', weight: 6.5, opacity: 0.6 },
+                    interactive: false
+                });
+                this.activeProductGroup.addLayer(halo7);
                 const changeLayer = L.geoJSON(allData.step7ChangeRates, {
                     style: f => {
                         const exc = f.properties.winter_excursion_m || 0;
-                        const color = exc > 35 ? '#dc3545' : (exc > 20 ? '#f6ad55' : '#28a745');
+                        const color = exc > 35 ? '#D55E00' : (exc > 20 ? '#E69F00' : '#56B4E9');
                         return {
                             color,
                             weight: 4,
-                            opacity: 0.92
+                            opacity: 0.95
                         };
                     },
                     onEachFeature: (f, l) => {
@@ -517,24 +546,22 @@ class GeoportalMap {
                             if (this.onTransectClick) this.onTransectClick(p.transect_id);
                         });
                         l.bindPopup(`
-                            <div class="popup-title">📉 Step 7: El Niño Change (${p.transect_id})</div>
-                            <div class="popup-row"><span class="prop-name">Regime:</span><span class="prop-val">${p.regime}</span></div>
-                            <div class="popup-row"><span class="prop-name">Winter 23–24 Excursion:</span><span class="prop-val">${p.winter_excursion_m} m</span></div>
-                            <div class="popup-row"><span class="prop-name">USGS/Landsat Seasonal:</span><span class="prop-val">${p.usgs_historical_excursion_m || 'N/A'} m</span></div>
-                            <div class="popup-row"><span class="prop-name">Min / Max MHW Width:</span><span class="prop-val">${p.min_winter_mhw_m} m / ${p.max_winter_mhw_m} m</span></div>
-                            <div class="popup-row"><span class="prop-name">Landsat/USGS Baseline:</span><span class="prop-val">${p.x_ref_m} m</span></div>
+                            <div class="popup-title">📉 Step 7: El Niño Beach Swing (${p.transect_id})</div>
+                            <div class="popup-row"><span class="prop-name">Beach Type:</span><span class="prop-val">${p.regime}</span></div>
+                            <div class="popup-row"><span class="prop-name">2023–24 Storm Swing:</span><span class="prop-val">${p.winter_excursion_m} m</span></div>
+                            <div class="popup-row"><span class="prop-name">Typical Historical Swing:</span><span class="prop-val">${p.usgs_historical_excursion_m || 'N/A'} m</span></div>
+                            <div class="popup-row"><span class="prop-name">Narrowest / Widest:</span><span class="prop-val">${p.min_winter_mhw_m} m / ${p.max_winter_mhw_m} m</span></div>
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(changeLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#dc3545;height:4px"></i> Severe Storm Excursion (> 35 m)</span>
-                <span class="legend-item"><i style="background:#f6ad55;height:4px"></i> Moderate Excursion (20–35 m)</span>
-                <span class="legend-item"><i style="background:#28a745;height:4px"></i> Stable / Low Excursion (< 20 m)</span>
+                <span class="legend-item"><i style="background:#D55E00;height:4px"></i> Large El Niño Swing (&gt; 35 m)</span>
+                <span class="legend-item"><i style="background:#E69F00;height:4px"></i> Moderate Swing (20–35 m)</span>
+                <span class="legend-item"><i style="background:#56B4E9;height:4px"></i> Narrow / Rock-Limited (&lt; 20 m)</span>
             `;
         } else if (stepNum === 8) {
-            // Step 8: Critical Pinch-Point & Infrastructure Vulnerability Hotspots
             if (allData.step7ChangeRates) {
                 this.activeProductGroup.addLayer(
                     L.geoJSON(allData.step7ChangeRates, {
@@ -547,11 +574,11 @@ class GeoportalMap {
                     pointToLayer: (f, latlng) => {
                         const isCrit = f.properties.risk_level.startsWith('CRITICAL');
                         return L.circleMarker(latlng, {
-                            radius: isCrit ? 7 : 5.5,
-                            fillColor: isCrit ? '#dc3545' : '#dd6b20',
-                            color: '#ffffff',
+                            radius: isCrit ? 7.5 : 5.8,
+                            fillColor: isCrit ? '#D55E00' : '#E69F00',
+                            color: '#0b1e36',
                             weight: 2,
-                            fillOpacity: 0.95
+                            fillOpacity: 0.96
                         });
                     },
                     onEachFeature: (f, l) => {
@@ -560,19 +587,19 @@ class GeoportalMap {
                             if (this.onTransectClick) this.onTransectClick(p.transect_id);
                         });
                         l.bindPopup(`
-                            <div class="popup-title">⚠️ Step 8: Coastal Hazard Hotspot (${p.transect_id})</div>
-                            <div class="popup-row"><span class="prop-name">Hazard Tier:</span><span class="prop-val">${p.risk_level}</span></div>
-                            <div class="popup-row"><span class="prop-name">Min Dry Beach (MHW):</span><span class="prop-val">${p.min_winter_mhw_m} m</span></div>
-                            <div class="popup-row"><span class="prop-name">Winter Storm Swing:</span><span class="prop-val">${p.winter_excursion_m} m</span></div>
-                            <p style="margin:6px 0 0;font-size:0.8rem;color:#c53030;"><strong>Action:</strong> ${p.recommendation}</p>
+                            <div class="popup-title">⚠️ Step 8: Narrow Beach Hotspot (${p.transect_id})</div>
+                            <div class="popup-row"><span class="prop-name">Pinch-Point Tier:</span><span class="prop-val">${p.risk_level}</span></div>
+                            <div class="popup-row"><span class="prop-name">Narrowest Dry Sand:</span><span class="prop-val">${p.min_winter_mhw_m} m</span></div>
+                            <div class="popup-row"><span class="prop-name">Storm Swing:</span><span class="prop-val">${p.winter_excursion_m} m</span></div>
+                            <p style="margin:6px 0 0;font-size:0.8rem;color:#9a3412;"><strong>Why 3-m CubeSats + Capstone Matter:</strong> ${p.recommendation}</p>
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(hotspotLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#dc3545;border:2px solid #fff;border-radius:50%"></i> Critical Pinch-Point (Min MHW < 12 m)</span>
-                <span class="legend-item"><i style="background:#dd6b20;border:2px solid #fff;border-radius:50%"></i> High Storm Excursion (> 35 m)</span>
+                <span class="legend-item"><i style="background:#D55E00;border:2px solid #fff;border-radius:50%"></i> Narrow Rock-Wall Pinch-Point (&lt; 12 m sand)</span>
+                <span class="legend-item"><i style="background:#E69F00;border:2px solid #fff;border-radius:50%"></i> Large Storm Retreat (&gt; 35 m)</span>
             `;
         }
 
