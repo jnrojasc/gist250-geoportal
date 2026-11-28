@@ -3,53 +3,53 @@
   "title": "Acquire + Screen (Planet API & UDM2 Cloud/Haze Audit)",
   "monthly_usable_days": [
     {
-      "month": "2023-10",
-      "ps_scene_usable_days": 11,
-      "ps_estimate_usable_days": 6,
+      "month": "Oct 23",
+      "ps_scene_usable_days": 5,
       "s2_usable_days": 3,
-      "landsat_est_usable_days": 1
+      "landsat_est_usable_days": 0,
+      "multisensor_msl_050m_days": 3
     },
     {
-      "month": "2023-11",
-      "ps_scene_usable_days": 9,
-      "ps_estimate_usable_days": 5,
+      "month": "Nov 23",
+      "ps_scene_usable_days": 4,
       "s2_usable_days": 5,
-      "landsat_est_usable_days": 2
+      "landsat_est_usable_days": 0,
+      "multisensor_msl_050m_days": 3
     },
     {
-      "month": "2023-12",
-      "ps_scene_usable_days": 12,
-      "ps_estimate_usable_days": 8,
+      "month": "Dec 23",
+      "ps_scene_usable_days": 4,
       "s2_usable_days": 3,
-      "landsat_est_usable_days": 1
+      "landsat_est_usable_days": 2,
+      "multisensor_msl_050m_days": 4
     },
     {
-      "month": "2024-01",
-      "ps_scene_usable_days": 7,
-      "ps_estimate_usable_days": 6,
+      "month": "Jan 24",
+      "ps_scene_usable_days": 2,
       "s2_usable_days": 4,
-      "landsat_est_usable_days": 2
+      "landsat_est_usable_days": 2,
+      "multisensor_msl_050m_days": 4
     },
     {
-      "month": "2024-02",
-      "ps_scene_usable_days": 7,
-      "ps_estimate_usable_days": 4,
+      "month": "Feb 24",
+      "ps_scene_usable_days": 4,
       "s2_usable_days": 5,
-      "landsat_est_usable_days": 2
+      "landsat_est_usable_days": 2,
+      "multisensor_msl_050m_days": 5
     },
     {
-      "month": "2024-03",
-      "ps_scene_usable_days": 10,
-      "ps_estimate_usable_days": 9,
-      "s2_usable_days": 3,
-      "landsat_est_usable_days": 1
+      "month": "Mar 24",
+      "ps_scene_usable_days": 2,
+      "s2_usable_days": 2,
+      "landsat_est_usable_days": 3,
+      "multisensor_msl_050m_days": 5
     },
     {
-      "month": "2024-04",
-      "ps_scene_usable_days": 6,
-      "ps_estimate_usable_days": 3,
+      "month": "Apr 24",
+      "ps_scene_usable_days": 3,
       "s2_usable_days": 3,
-      "landsat_est_usable_days": 1
+      "landsat_est_usable_days": 1,
+      "multisensor_msl_050m_days": 3
     }
   ],
   "screening_audit": {
@@ -64,5 +64,13 @@
     "precision": 1.0,
     "recall": 1.0,
     "f1_score": 1.0
+  },
+  "v3_1_summary": {
+    "ps_usable_strips": 26,
+    "ps_unique_dates": 24,
+    "s2_unique_dates": 25,
+    "landsat_unique_dates": 10,
+    "combined_unique_dates": 49,
+    "near_msl_050m_dates": 27
   }
 }

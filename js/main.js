@@ -95,6 +95,15 @@ class GeoportalApp {
             });
         }
 
+        // Operational Tide Filter selector (All Tides vs Near-MSL +-0.50m)
+        const tideSel = document.getElementById('tide-filter-select');
+        if (tideSel) {
+            tideSel.addEventListener('change', () => {
+                const curTid = document.getElementById('transect-select')?.value || 'CA_S017_T042';
+                this.metricsDashboard.renderTransectInspector(curTid);
+            });
+        }
+
         // QA Figure switcher
         const figSel = document.getElementById('qa-figure-select');
         const figImg = document.getElementById('qa-figure-img');

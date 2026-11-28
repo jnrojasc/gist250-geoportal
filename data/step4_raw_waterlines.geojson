@@ -5,374 +5,538 @@
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T033",
+        "x_raw_m": 11.66,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3635388,
+          33.1701257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T034",
+        "x_raw_m": -2.84,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3640496,
+          33.1709149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T036",
+        "x_raw_m": -2.02,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3653024,
+          33.17236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T037",
+        "x_raw_m": -3.93,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3659437,
+          33.1730687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T040",
+        "x_raw_m": 1.97,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3678148,
+          33.1751945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T041",
+        "x_raw_m": 5.78,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3684705,
+          33.1759077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S017_T042",
-        "x_raw_m": 28.11,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 32.42
+        "x_raw_m": 27.46,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3690695,
-          33.1766552
+          -117.3690642,
+          33.1766589
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T043",
+        "x_raw_m": -0.16,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3697739,
+          33.1773164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S017_T044",
-        "x_raw_m": 47.16,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 2.76
+        "x_raw_m": 0.24,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3707888,
-          33.1777879
+          -117.3703832,
+          33.1780384
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T051",
+        "x_raw_m": 38.15,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3750665,
+          33.1828802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T056",
+        "x_raw_m": -3.61,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3778945,
+          33.1866569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S017_T060",
+        "x_raw_m": 0.7,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3803076,
+          33.1895948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S017_T064",
-        "x_raw_m": 50.58,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 27.42
+        "x_raw_m": 22.36,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3831476,
-          33.1922483
+          -117.3829226,
+          33.1924186
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 49.54,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 37.12
+        "transect_id": "CA_S018_T004",
+        "x_raw_m": 35.37,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3837603,
-          33.1929842
+          -117.3873139,
+          33.1974014
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 51.15,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.385597,
-          33.1951385
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 39.83,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3861478,
-          33.1959033
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 52.51,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3869961,
-          33.1964967
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 34.6,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.387913,
-          33.1981405
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S018_T006",
-        "x_raw_m": 63.61,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 50.47
+        "x_raw_m": 44.98,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3887801,
-          33.1986961
+          -117.3886297,
+          33.1988068
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S018_T008",
-        "x_raw_m": 7.65,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 0.06
+        "x_raw_m": 12.78,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3900245,
-          33.2001598
+          -117.3900641,
+          33.2001276
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 235.07,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 264.75
+        "transect_id": "CA_S018_T009",
+        "x_raw_m": 10.59,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3910812,
-          33.2018121
+          -117.3906477,
+          33.2009025
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "transect_id": "CA_S019_T000",
+        "x_raw_m": 72.3,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3927574,
+          33.2029148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S019_T001",
-        "x_raw_m": 108.26,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 130.81
+        "x_raw_m": 96.59,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3935546,
-          33.2035296
+          -117.3934531,
+          33.2035912
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S019_T003",
-        "x_raw_m": 140.02,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 152.3
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3950494,
-          33.2047482
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-02-10",
-        "transect_id": "CA_S019_T004",
-        "x_raw_m": 144.67,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 150.94
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.395733,
-          33.2054223
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
         "transect_id": "CA_S019_T005",
-        "x_raw_m": 113.63,
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496,
-        "x_ref_m": 117.2
+        "x_raw_m": 82.2,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.396436,
-          33.2061028
+          -117.3962252,
+          33.2063241
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
         "sat_date": "2024-02-10",
-        "z_tide_m": 1.605,
-        "threshold_ndwi": 0.1496
+        "transect_id": "CA_S019_T006",
+        "x_raw_m": 60.88,
+        "z_tide_m": 1.714,
+        "z_water_m": 1.863,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3970609,
+          33.2068834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (High Tide +1.64m)",
+        "sat_date": "2024-02-10",
+        "z_tide_m": 1.714,
+        "threshold_ndwi": 0.0
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -117.3690695,
-            33.1766552
+            -117.3635388,
+            33.1701257
           ],
           [
-            -117.3707888,
-            33.1777879
+            -117.3640496,
+            33.1709149
           ],
           [
-            -117.3831476,
-            33.1922483
+            -117.3653024,
+            33.17236
           ],
           [
-            -117.3837603,
-            33.1929842
+            -117.3659437,
+            33.1730687
           ],
           [
-            -117.385597,
-            33.1951385
+            -117.3678148,
+            33.1751945
           ],
           [
-            -117.3861478,
-            33.1959033
+            -117.3684705,
+            33.1759077
           ],
           [
-            -117.3869961,
-            33.1964967
+            -117.3690642,
+            33.1766589
           ],
           [
-            -117.387913,
-            33.1981405
+            -117.3697739,
+            33.1773164
           ],
           [
-            -117.3887801,
-            33.1986961
+            -117.3703832,
+            33.1780384
           ],
           [
-            -117.3900245,
-            33.2001598
+            -117.3750665,
+            33.1828802
           ],
           [
-            -117.3910812,
-            33.2018121
+            -117.3778945,
+            33.1866569
           ],
           [
-            -117.3935546,
-            33.2035296
+            -117.3803076,
+            33.1895948
           ],
           [
-            -117.3950494,
-            33.2047482
+            -117.3829226,
+            33.1924186
           ],
           [
-            -117.395733,
-            33.2054223
+            -117.3873139,
+            33.1974014
           ],
           [
-            -117.396436,
-            33.2061028
+            -117.3886297,
+            33.1988068
+          ],
+          [
+            -117.3900641,
+            33.2001276
+          ],
+          [
+            -117.3906477,
+            33.2009025
+          ],
+          [
+            -117.3927574,
+            33.2029148
+          ],
+          [
+            -117.3934531,
+            33.2035912
+          ],
+          [
+            -117.3962252,
+            33.2063241
+          ],
+          [
+            -117.3970609,
+            33.2068834
           ]
         ]
       }
@@ -380,3074 +544,3691 @@
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T040",
-        "x_raw_m": 9.37,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 4.25
+        "transect_id": "CA_S017_T033",
+        "x_raw_m": 6.87,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3678816,
-          33.1751584
+          -117.363498,
+          33.1701519
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T042",
-        "x_raw_m": 56.97,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 32.42
+        "transect_id": "CA_S017_T034",
+        "x_raw_m": 3.61,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.369309,
-          33.1764903
+          -117.3640806,
+          33.1708954
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T044",
-        "x_raw_m": 11.87,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 2.76
+        "transect_id": "CA_S017_T035",
+        "x_raw_m": 6.8,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3704837,
-          33.1779763
+          -117.3647175,
+          33.1716098
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 12.03,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 1.27
+        "transect_id": "CA_S017_T036",
+        "x_raw_m": 3.86,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3735671,
-          33.1815949
+          -117.3653349,
+          33.1723383
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T050",
-        "x_raw_m": 13.37,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 0.04
+        "transect_id": "CA_S017_T038",
+        "x_raw_m": 3.81,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3742238,
-          33.1822948
+          -117.3666008,
+          33.1737577
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T053",
-        "x_raw_m": 5.59,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 0.04
+        "transect_id": "CA_S017_T039",
+        "x_raw_m": 5.36,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3760944,
-          33.184454
+          -117.3672338,
+          33.1744555
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T056",
-        "x_raw_m": 16.11,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 0.14
+        "transect_id": "CA_S017_T041",
+        "x_raw_m": 18.25,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3780339,
-          33.1865711
+          -117.3685786,
+          33.1758416
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T057",
-        "x_raw_m": 25.01,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 1.24
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3787131,
-          33.1872578
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T058",
-        "x_raw_m": 13.69,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 6.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3792248,
-          33.1880455
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T061",
-        "x_raw_m": 31.11,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 14.7
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3811722,
-          33.1901536
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T062",
-        "x_raw_m": 41.98,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 20.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3818566,
-          33.1908318
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T063",
-        "x_raw_m": 98.41,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 33.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3829134,
-          33.1912325
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T064",
-        "x_raw_m": 54.63,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 27.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3831799,
-          33.1922238
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 93.43,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 37.12
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3841074,
-          33.1927167
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 92.32,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3859806,
-          33.1949545
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 99.39,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3866943,
-          33.1956249
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 88.16,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3873101,
-          33.1963131
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 106.36,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3879237,
-          33.1970178
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 82.41,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3883182,
-          33.1978761
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T006",
-        "x_raw_m": 80.01,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 50.47
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3889124,
-          33.1985986
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T008",
-        "x_raw_m": 13.89,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 0.06
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3900726,
-          33.2001206
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 341.24,
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678,
-        "x_ref_m": 264.75
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3918737,
-          33.2011242
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-02",
-        "z_tide_m": -0.084,
-        "threshold_ndwi": 0.0678
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -117.3678816,
-            33.1751584
-          ],
-          [
-            -117.369309,
-            33.1764903
-          ],
-          [
-            -117.3704837,
-            33.1779763
-          ],
-          [
-            -117.3735671,
-            33.1815949
-          ],
-          [
-            -117.3742238,
-            33.1822948
-          ],
-          [
-            -117.3760944,
-            33.184454
-          ],
-          [
-            -117.3780339,
-            33.1865711
-          ],
-          [
-            -117.3787131,
-            33.1872578
-          ],
-          [
-            -117.3792248,
-            33.1880455
-          ],
-          [
-            -117.3811722,
-            33.1901536
-          ],
-          [
-            -117.3818566,
-            33.1908318
-          ],
-          [
-            -117.3829134,
-            33.1912325
-          ],
-          [
-            -117.3831799,
-            33.1922238
-          ],
-          [
-            -117.3841074,
-            33.1927167
-          ],
-          [
-            -117.3859806,
-            33.1949545
-          ],
-          [
-            -117.3866943,
-            33.1956249
-          ],
-          [
-            -117.3873101,
-            33.1963131
-          ],
-          [
-            -117.3879237,
-            33.1970178
-          ],
-          [
-            -117.3883182,
-            33.1978761
-          ],
-          [
-            -117.3889124,
-            33.1985986
-          ],
-          [
-            -117.3900726,
-            33.2001206
-          ],
-          [
-            -117.3918737,
-            33.2011242
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T040",
-        "x_raw_m": 23.08,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 4.25
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3680053,
-          33.1750916
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T040",
-        "x_raw_m": 20.59,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 4.25
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3679828,
-          33.1751038
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T042",
-        "x_raw_m": 33.84,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 32.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3691171,
-          33.1766224
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T042",
-        "x_raw_m": 33.26,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 32.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3691123,
-          33.1766257
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T044",
-        "x_raw_m": 17.42,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 2.76
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3705317,
-          33.1779467
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T044",
-        "x_raw_m": 17.31,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 2.76
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3705307,
-          33.1779473
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 1.89,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 1.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3734786,
-          33.181648
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 1.33,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 1.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3734737,
-          33.1816509
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T050",
-        "x_raw_m": 2.28,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3741277,
-          33.1823537
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T050",
-        "x_raw_m": 1.63,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.374122,
-          33.1823572
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T053",
-        "x_raw_m": 1.28,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3760574,
-          33.1844772
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T056",
-        "x_raw_m": 23.51,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 0.14
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.378098,
-          33.1865317
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T056",
-        "x_raw_m": 19.37,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 0.14
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3780622,
-          33.1865537
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T058",
-        "x_raw_m": 44.35,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 6.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3794912,
-          33.1878833
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T058",
-        "x_raw_m": 44.82,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 6.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3794953,
-          33.1878808
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T061",
-        "x_raw_m": 7.58,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 14.7
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3809753,
-          33.1902863
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T061",
-        "x_raw_m": 7.27,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 14.7
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3809727,
-          33.1902881
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T062",
-        "x_raw_m": 15.73,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 20.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3816413,
-          33.1909843
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T062",
-        "x_raw_m": 13.97,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 20.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3816268,
-          33.1909945
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T063",
-        "x_raw_m": 22.04,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 33.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3822999,
-          33.191689
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T063",
-        "x_raw_m": 18.46,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 33.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3822711,
-          33.1917104
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T064",
-        "x_raw_m": 34.96,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 27.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3830231,
-          33.1923425
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T064",
-        "x_raw_m": 34.11,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 27.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3830163,
-          33.1923477
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 41.09,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 37.12
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3836934,
-          33.1930357
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 37.75,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 37.12
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.383667,
-          33.1930561
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 44.77,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3855376,
-          33.195167
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 44.1,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3855313,
-          33.19517
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 40.29,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.386152,
-          33.1959012
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 36.33,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3861156,
-          33.1959197
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 32.24,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3868176,
-          33.1966011
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 27.53,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3867761,
-          33.1966254
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 47.03,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3874141,
-          33.1973384
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 43.27,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3873818,
-          33.1973587
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 54.22,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3880793,
-          33.198032
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 49.55,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3880397,
-          33.1980578
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T006",
-        "x_raw_m": 54.02,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 50.47
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3887027,
-          33.1987531
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T006",
-        "x_raw_m": 48.61,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 50.47
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.388659,
-          33.1987852
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T008",
-        "x_raw_m": 8.23,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 0.06
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.390029,
-          33.2001561
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T008",
-        "x_raw_m": 8.2,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 0.06
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3900288,
-          33.2001563
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 233.22,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878,
-        "x_ref_m": 264.75
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3910674,
-          33.2018241
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 229.72,
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0687,
-        "x_ref_m": 264.75
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3910413,
-          33.2018467
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "PlanetScope (3m)",
-        "sat_date": "2024-04-07",
-        "z_tide_m": 1.114,
-        "threshold_ndwi": 0.0878
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -117.3680053,
-            33.1750916
-          ],
-          [
-            -117.3679828,
-            33.1751038
-          ],
-          [
-            -117.3691171,
-            33.1766224
-          ],
-          [
-            -117.3691123,
-            33.1766257
-          ],
-          [
-            -117.3705317,
-            33.1779467
-          ],
-          [
-            -117.3705307,
-            33.1779473
-          ],
-          [
-            -117.3734786,
-            33.181648
-          ],
-          [
-            -117.3734737,
-            33.1816509
-          ],
-          [
-            -117.3741277,
-            33.1823537
-          ],
-          [
-            -117.374122,
-            33.1823572
-          ],
-          [
-            -117.3760574,
-            33.1844772
-          ],
-          [
-            -117.378098,
-            33.1865317
-          ],
-          [
-            -117.3780622,
-            33.1865537
-          ],
-          [
-            -117.3794912,
-            33.1878833
-          ],
-          [
-            -117.3794953,
-            33.1878808
-          ],
-          [
-            -117.3809753,
-            33.1902863
-          ],
-          [
-            -117.3809727,
-            33.1902881
-          ],
-          [
-            -117.3816413,
-            33.1909843
-          ],
-          [
-            -117.3816268,
-            33.1909945
-          ],
-          [
-            -117.3822999,
-            33.191689
-          ],
-          [
-            -117.3822711,
-            33.1917104
-          ],
-          [
-            -117.3830231,
-            33.1923425
-          ],
-          [
-            -117.3830163,
-            33.1923477
-          ],
-          [
-            -117.3836934,
-            33.1930357
-          ],
-          [
-            -117.383667,
-            33.1930561
-          ],
-          [
-            -117.3855376,
-            33.195167
-          ],
-          [
-            -117.3855313,
-            33.19517
-          ],
-          [
-            -117.386152,
-            33.1959012
-          ],
-          [
-            -117.3861156,
-            33.1959197
-          ],
-          [
-            -117.3868176,
-            33.1966011
-          ],
-          [
-            -117.3867761,
-            33.1966254
-          ],
-          [
-            -117.3874141,
-            33.1973384
-          ],
-          [
-            -117.3873818,
-            33.1973587
-          ],
-          [
-            -117.3880793,
-            33.198032
-          ],
-          [
-            -117.3880397,
-            33.1980578
-          ],
-          [
-            -117.3887027,
-            33.1987531
-          ],
-          [
-            -117.388659,
-            33.1987852
-          ],
-          [
-            -117.390029,
-            33.2001561
-          ],
-          [
-            -117.3900288,
-            33.2001563
-          ],
-          [
-            -117.3910674,
-            33.2018241
-          ],
-          [
-            -117.3910413,
-            33.2018467
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 5.63,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 1.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3735113,
-          33.1816284
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S017_T064",
-        "x_raw_m": 31.06,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 27.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.382992,
-          33.1923661
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 34.42,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 37.12
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3836407,
-          33.1930764
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T000",
-        "x_raw_m": 30.33,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 30.56
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3849312,
-          33.1944318
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 60.24,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3856817,
-          33.1950979
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 60.05,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3863333,
-          33.1958088
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 50.12,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3869751,
-          33.196509
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 59.48,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.387521,
-          33.1972711
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 52.73,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3880666,
-          33.1980403
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T006",
-        "x_raw_m": 54.43,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 50.47
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.388706,
-          33.1987506
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T008",
-        "x_raw_m": 0.07,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 0.06
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3899661,
-          33.2002074
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 246.9,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 264.75
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3911695,
-          33.2017354
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S019_T001",
-        "x_raw_m": 124.26,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 130.81
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3936938,
-          33.2034451
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S019_T003",
-        "x_raw_m": 133.87,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 152.3
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3950034,
-          33.204788
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S019_T004",
-        "x_raw_m": 141.74,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 150.94
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3957126,
-          33.2054424
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "transect_id": "CA_S019_T005",
-        "x_raw_m": 118.03,
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35,
-        "x_ref_m": 117.2
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3964655,
-          33.2060718
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-02-07",
-        "z_tide_m": 0.45,
-        "threshold_ndwi": 0.35
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -117.3735113,
-            33.1816284
-          ],
-          [
-            -117.382992,
-            33.1923661
-          ],
-          [
-            -117.3836407,
-            33.1930764
-          ],
-          [
-            -117.3849312,
-            33.1944318
-          ],
-          [
-            -117.3856817,
-            33.1950979
-          ],
-          [
-            -117.3863333,
-            33.1958088
-          ],
-          [
-            -117.3869751,
-            33.196509
-          ],
-          [
-            -117.387521,
-            33.1972711
-          ],
-          [
-            -117.3880666,
-            33.1980403
-          ],
-          [
-            -117.388706,
-            33.1987506
-          ],
-          [
-            -117.3899661,
-            33.2002074
-          ],
-          [
-            -117.3911695,
-            33.2017354
-          ],
-          [
-            -117.3936938,
-            33.2034451
-          ],
-          [
-            -117.3950034,
-            33.204788
-          ],
-          [
-            -117.3957126,
-            33.2054424
-          ],
-          [
-            -117.3964655,
-            33.2060718
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T040",
-        "x_raw_m": 11.26,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 4.25
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3678986,
-          33.1751492
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
         "transect_id": "CA_S017_T042",
-        "x_raw_m": 43.93,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 32.42
+        "x_raw_m": 50.43,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3692008,
-          33.1765648
+          -117.3692547,
+          33.1765277
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T044",
-        "x_raw_m": 9.86,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 2.76
+        "transect_id": "CA_S017_T043",
+        "x_raw_m": 12.89,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3704663,
-          33.1779871
+          -117.3698829,
+          33.1772448
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 13.73,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 1.27
+        "transect_id": "CA_S017_T047",
+        "x_raw_m": 25.71,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.373582,
-          33.181586
+          -117.3724613,
+          33.1800722
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
         "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T050",
-        "x_raw_m": 5.2,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.374153,
-          33.1823382
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T053",
-        "x_raw_m": 3.89,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3760798,
-          33.1844631
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T056",
-        "x_raw_m": 16.13,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 0.14
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3780341,
-          33.186571
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T057",
-        "x_raw_m": 8.75,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 1.24
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3785716,
-          33.1873436
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T058",
-        "x_raw_m": 13.06,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 6.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3792194,
-          33.1880488
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T061",
-        "x_raw_m": 18.24,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 14.7
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3810645,
-          33.1902262
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T062",
-        "x_raw_m": 23.32,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 20.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3817035,
-          33.1909402
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T063",
-        "x_raw_m": 27.59,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 33.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3823444,
-          33.1916558
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T064",
-        "x_raw_m": 44.83,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 27.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3831017,
-          33.192283
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S017_T065",
-        "x_raw_m": 61.0,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 37.12
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3838509,
-          33.1929144
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 60.51,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 42.83
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3856842,
-          33.1950967
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T002",
-        "x_raw_m": 60.71,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 38.09
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3863393,
-          33.1958057
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T003",
-        "x_raw_m": 50.5,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 24.63
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3869784,
-          33.1965071
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 65.61,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3875736,
-          33.197238
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T005",
-        "x_raw_m": 64.75,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 62.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3881685,
-          33.1979738
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T006",
-        "x_raw_m": 67.38,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 50.47
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3888105,
-          33.1986737
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T008",
-        "x_raw_m": 4.73,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 0.06
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.390002,
-          33.2001781
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T010",
-        "x_raw_m": 292.19,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 264.75
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3915076,
-          33.201442
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "transect_id": "CA_S018_T011",
-        "x_raw_m": 313.66,
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334,
-        "x_ref_m": 229.66
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3924812,
-          33.201877
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-02",
-        "z_tide_m": -0.086,
-        "threshold_ndwi": 0.1334
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -117.3678986,
-            33.1751492
-          ],
-          [
-            -117.3692008,
-            33.1765648
-          ],
-          [
-            -117.3704663,
-            33.1779871
-          ],
-          [
-            -117.373582,
-            33.181586
-          ],
-          [
-            -117.374153,
-            33.1823382
-          ],
-          [
-            -117.3760798,
-            33.1844631
-          ],
-          [
-            -117.3780341,
-            33.186571
-          ],
-          [
-            -117.3785716,
-            33.1873436
-          ],
-          [
-            -117.3792194,
-            33.1880488
-          ],
-          [
-            -117.3810645,
-            33.1902262
-          ],
-          [
-            -117.3817035,
-            33.1909402
-          ],
-          [
-            -117.3823444,
-            33.1916558
-          ],
-          [
-            -117.3831017,
-            33.192283
-          ],
-          [
-            -117.3838509,
-            33.1929144
-          ],
-          [
-            -117.3856842,
-            33.1950967
-          ],
-          [
-            -117.3863393,
-            33.1958057
-          ],
-          [
-            -117.3869784,
-            33.1965071
-          ],
-          [
-            -117.3875736,
-            33.197238
-          ],
-          [
-            -117.3881685,
-            33.1979738
-          ],
-          [
-            -117.3888105,
-            33.1986737
-          ],
-          [
-            -117.390002,
-            33.2001781
-          ],
-          [
-            -117.3915076,
-            33.201442
-          ],
-          [
-            -117.3924812,
-            33.201877
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T040",
-        "x_raw_m": 11.84,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 4.25
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3679039,
-          33.1751464
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T042",
-        "x_raw_m": 43.29,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 32.42
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3691955,
-          33.1765684
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T044",
-        "x_raw_m": 9.73,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 2.76
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3704652,
-          33.1779878
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T049",
-        "x_raw_m": 13.57,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 1.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3735806,
-          33.1815868
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T050",
-        "x_raw_m": 5.89,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3741589,
-          33.1823345
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T053",
-        "x_raw_m": 3.63,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 0.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3760776,
-          33.1844645
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T056",
-        "x_raw_m": 3.62,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 0.14
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3779258,
-          33.1866376
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T057",
-        "x_raw_m": 8.64,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 1.24
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3785707,
-          33.1873442
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T058",
-        "x_raw_m": 0.38,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 6.27
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3791092,
-          33.1881159
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T061",
-        "x_raw_m": 16.28,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 14.7
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3810481,
-          33.1902373
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T062",
-        "x_raw_m": 22.59,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 20.04
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3816975,
-          33.1909445
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S017_T063",
+        "transect_id": "CA_S017_T048",
         "x_raw_m": 26.95,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 33.66
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3823393,
-          33.1916596
+          -117.3731155,
+          33.1807746
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T050",
+        "x_raw_m": 10.05,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.374195,
+          33.1823124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T051",
+        "x_raw_m": 18.4,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3748954,
+          33.1829852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T052",
+        "x_raw_m": 16.39,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.375526,
+          33.1837003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T053",
+        "x_raw_m": 4.47,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3760848,
+          33.18446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T054",
+        "x_raw_m": 6.27,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3767176,
+          33.185174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T055",
+        "x_raw_m": 6.45,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3773998,
+          33.1858571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T056",
+        "x_raw_m": 8.96,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3779721,
+          33.1866092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T057",
+        "x_raw_m": 23.04,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3786959,
+          33.1872682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T058",
+        "x_raw_m": 9.98,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3791926,
+          33.1880651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T060",
+        "x_raw_m": 24.98,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3805111,
+          33.1894581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T061",
+        "x_raw_m": 30.2,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3811646,
+          33.1901588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T062",
+        "x_raw_m": 38.31,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3818265,
+          33.1908531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T063",
+        "x_raw_m": 37.39,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3824232,
+          33.1915973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S017_T064",
-        "x_raw_m": 31.77,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 27.42
+        "x_raw_m": 53.83,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3829976,
-          33.1923618
+          -117.3831735,
+          33.1922286
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S017_T065",
-        "x_raw_m": 47.3,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 37.12
+        "x_raw_m": 91.53,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3837426,
-          33.1929979
+          -117.3840923,
+          33.1927283
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T001",
-        "x_raw_m": 49.48,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 42.83
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T066",
+        "x_raw_m": 87.36,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3855814,
-          33.195146
+          -117.3846755,
+          33.1934868
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T002",
-        "x_raw_m": 48.26,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 38.09
+        "x_raw_m": 95.23,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3862251,
-          33.1958639
+          -117.3866561,
+          33.1956444
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T003",
-        "x_raw_m": 30.86,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 24.63
+        "x_raw_m": 85.21,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3868054,
-          33.1966082
+          -117.3872841,
+          33.1963284
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T004",
-        "x_raw_m": 48.41,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 39.78
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.3874259,
-          33.197331
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T005",
-        "x_raw_m": 52.61,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 62.66
+        "x_raw_m": 78.87,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3880656,
-          33.1980409
+          -117.3882882,
+          33.1978957
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T006",
-        "x_raw_m": 54.18,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 50.47
+        "x_raw_m": 78.06,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.388704,
-          33.1987521
+          -117.3888967,
+          33.1986102
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T007",
+        "x_raw_m": 69.41,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3894534,
+          33.1993848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T008",
-        "x_raw_m": 0.59,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 0.06
+        "x_raw_m": 13.57,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3899701,
-          33.2002041
+          -117.3900701,
+          33.2001226
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T009",
+        "x_raw_m": 52.48,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3909637,
+          33.2006339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
         "transect_id": "CA_S018_T010",
-        "x_raw_m": 249.45,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 264.75
+        "x_raw_m": 339.72,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3911885,
-          33.2017189
+          -117.3918624,
+          33.2011341
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_point",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "transect_id": "CA_S018_T011",
-        "x_raw_m": 212.12,
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879,
-        "x_ref_m": 229.66
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T000",
+        "x_raw_m": 152.48,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.3917233,
-          33.2025349
+          -117.3934549,
+          33.2024917
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "feature_kind": "raw_line",
-        "sensor": "Sentinel-2 (10m)",
-        "sat_date": "2024-04-07",
-        "z_tide_m": 0.731,
-        "threshold_ndwi": 0.1879
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T001",
+        "x_raw_m": 159.35,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3939991,
+          33.2032599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T002",
+        "x_raw_m": 141.22,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3946165,
+          33.2039423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T003",
+        "x_raw_m": 162.04,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.395214,
+          33.2046058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T004",
+        "x_raw_m": 168.05,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3958963,
+          33.2052621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T005",
+        "x_raw_m": 149.03,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3966734,
+          33.2058536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T006",
+        "x_raw_m": 131.76,
+        "z_tide_m": -0.101,
+        "z_water_m": 0.07,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "NEG_NDWI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3975216,
+          33.2063747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "PlanetScope 3.0m SR (Sub-MLLW -0.10m)",
+        "sat_date": "2024-04-02",
+        "z_tide_m": -0.101,
+        "threshold_ndwi": 0.0
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -117.3679039,
-            33.1751464
+            -117.363498,
+            33.1701519
           ],
           [
-            -117.3691955,
-            33.1765684
+            -117.3640806,
+            33.1708954
           ],
           [
-            -117.3704652,
-            33.1779878
+            -117.3647175,
+            33.1716098
           ],
           [
-            -117.3735806,
-            33.1815868
+            -117.3653349,
+            33.1723383
           ],
           [
-            -117.3741589,
-            33.1823345
+            -117.3666008,
+            33.1737577
           ],
           [
-            -117.3760776,
-            33.1844645
+            -117.3672338,
+            33.1744555
           ],
           [
-            -117.3779258,
-            33.1866376
+            -117.3685786,
+            33.1758416
           ],
           [
-            -117.3785707,
-            33.1873442
+            -117.3692547,
+            33.1765277
           ],
           [
-            -117.3791092,
-            33.1881159
+            -117.3698829,
+            33.1772448
           ],
           [
-            -117.3810481,
-            33.1902373
+            -117.3724613,
+            33.1800722
           ],
           [
-            -117.3816975,
-            33.1909445
+            -117.3731155,
+            33.1807746
           ],
           [
-            -117.3823393,
-            33.1916596
+            -117.374195,
+            33.1823124
           ],
           [
-            -117.3829976,
-            33.1923618
+            -117.3748954,
+            33.1829852
           ],
           [
-            -117.3837426,
-            33.1929979
+            -117.375526,
+            33.1837003
           ],
           [
-            -117.3855814,
-            33.195146
+            -117.3760848,
+            33.18446
           ],
           [
-            -117.3862251,
-            33.1958639
+            -117.3767176,
+            33.185174
           ],
           [
-            -117.3868054,
-            33.1966082
+            -117.3773998,
+            33.1858571
           ],
           [
-            -117.3874259,
-            33.197331
+            -117.3779721,
+            33.1866092
           ],
           [
-            -117.3880656,
-            33.1980409
+            -117.3786959,
+            33.1872682
           ],
           [
-            -117.388704,
-            33.1987521
+            -117.3791926,
+            33.1880651
           ],
           [
-            -117.3899701,
-            33.2002041
+            -117.3805111,
+            33.1894581
           ],
           [
-            -117.3911885,
-            33.2017189
+            -117.3811646,
+            33.1901588
           ],
           [
-            -117.3917233,
-            33.2025349
+            -117.3818265,
+            33.1908531
+          ],
+          [
+            -117.3824232,
+            33.1915973
+          ],
+          [
+            -117.3831735,
+            33.1922286
+          ],
+          [
+            -117.3840923,
+            33.1927283
+          ],
+          [
+            -117.3846755,
+            33.1934868
+          ],
+          [
+            -117.3866561,
+            33.1956444
+          ],
+          [
+            -117.3872841,
+            33.1963284
+          ],
+          [
+            -117.3882882,
+            33.1978957
+          ],
+          [
+            -117.3888967,
+            33.1986102
+          ],
+          [
+            -117.3894534,
+            33.1993848
+          ],
+          [
+            -117.3900701,
+            33.2001226
+          ],
+          [
+            -117.3909637,
+            33.2006339
+          ],
+          [
+            -117.3918624,
+            33.2011341
+          ],
+          [
+            -117.3934549,
+            33.2024917
+          ],
+          [
+            -117.3939991,
+            33.2032599
+          ],
+          [
+            -117.3946165,
+            33.2039423
+          ],
+          [
+            -117.395214,
+            33.2046058
+          ],
+          [
+            -117.3958963,
+            33.2052621
+          ],
+          [
+            -117.3966734,
+            33.2058536
+          ],
+          [
+            -117.3975216,
+            33.2063747
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T033",
+        "x_raw_m": 9.07,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3635168,
+          33.1701398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T034",
+        "x_raw_m": 6.68,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.364107,
+          33.1708788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T035",
+        "x_raw_m": 5.09,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.364703,
+          33.1716192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T036",
+        "x_raw_m": 3.99,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.365336,
+          33.1723376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T037",
+        "x_raw_m": 1.25,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3659542,
+          33.1730617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T038",
+        "x_raw_m": 1.35,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3665797,
+          33.1737709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T039",
+        "x_raw_m": 8.56,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3672622,
+          33.1744393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T040",
+        "x_raw_m": 15.17,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.367934,
+          33.1751302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T041",
+        "x_raw_m": 17.93,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3685759,
+          33.1758433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T042",
+        "x_raw_m": 42.68,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3691905,
+          33.1765719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T043",
+        "x_raw_m": 8.07,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3698421,
+          33.1772716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T044",
+        "x_raw_m": 14.44,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3705059,
+          33.1779626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T045",
+        "x_raw_m": 8.66,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3710583,
+          33.1787254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T046",
+        "x_raw_m": 14.77,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3717483,
+          33.1794044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T047",
+        "x_raw_m": 10.45,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3723265,
+          33.1801501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T048",
+        "x_raw_m": 14.68,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3730072,
+          33.1808375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T049",
+        "x_raw_m": 14.81,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3735914,
+          33.1815803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T050",
+        "x_raw_m": 11.07,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3742038,
+          33.182307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T051",
+        "x_raw_m": 8.72,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3748115,
+          33.1830366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T052",
+        "x_raw_m": 4.25,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.375421,
+          33.1837652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T053",
+        "x_raw_m": 4.99,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3760893,
+          33.1844572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T054",
+        "x_raw_m": 6.38,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3767185,
+          33.1851734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T055",
+        "x_raw_m": 1.62,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3773583,
+          33.1858832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T056",
+        "x_raw_m": 6.09,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3779472,
+          33.1866245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T057",
+        "x_raw_m": 7.85,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3785638,
+          33.1873484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T058",
+        "x_raw_m": 3.18,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3791335,
+          33.1881011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T059",
+        "x_raw_m": 6.95,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3797726,
+          33.1888131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T060",
+        "x_raw_m": 12.53,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3804067,
+          33.1895282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T061",
+        "x_raw_m": 15.68,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3810431,
+          33.1902407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T062",
+        "x_raw_m": 23.65,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3817062,
+          33.1909383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T063",
+        "x_raw_m": 32.05,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3823803,
+          33.1916292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T064",
+        "x_raw_m": 38.6,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3830521,
+          33.1923206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T065",
+        "x_raw_m": 52.57,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3837843,
+          33.1929657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S017_T066",
+        "x_raw_m": 58.14,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3844444,
+          33.1936649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T000",
+        "x_raw_m": 39.89,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3850203,
+          33.194389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T001",
+        "x_raw_m": 54.74,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3856305,
+          33.1951225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T002",
+        "x_raw_m": 50.97,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.38625,
+          33.1958513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T003",
+        "x_raw_m": 37.65,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3868652,
+          33.1965733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T004",
+        "x_raw_m": 54.59,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.387479,
+          33.1972976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T005",
+        "x_raw_m": 59.0,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3881197,
+          33.1980056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T006",
+        "x_raw_m": 58.58,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3887395,
+          33.198726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T007",
+        "x_raw_m": 50.03,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3893027,
+          33.1995052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T008",
+        "x_raw_m": 8.06,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3900277,
+          33.2001572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T009",
+        "x_raw_m": 18.39,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3907065,
+          33.2008525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S018_T010",
+        "x_raw_m": 267.32,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.391322,
+          33.2016031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T000",
+        "x_raw_m": 106.72,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3930568,
+          33.2027332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T001",
+        "x_raw_m": 123.23,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3936849,
+          33.2034505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T002",
+        "x_raw_m": 109.34,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3943519,
+          33.2041245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T003",
+        "x_raw_m": 132.56,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3949936,
+          33.2047964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T004",
+        "x_raw_m": 139.27,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3956954,
+          33.2054593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T005",
+        "x_raw_m": 109.86,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3964108,
+          33.2061293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "transect_id": "CA_S019_T006",
+        "x_raw_m": 81.47,
+        "z_tide_m": 0.63,
+        "z_water_m": 0.731,
+        "in_msl_050m": true,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3971947,
+          33.2067356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Sentinel-2 10.0m TOA (SWIR1)",
+        "sat_date": "2024-04-07",
+        "z_tide_m": 0.63,
+        "threshold_ndwi": 0.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -117.3635168,
+            33.1701398
+          ],
+          [
+            -117.364107,
+            33.1708788
+          ],
+          [
+            -117.364703,
+            33.1716192
+          ],
+          [
+            -117.365336,
+            33.1723376
+          ],
+          [
+            -117.3659542,
+            33.1730617
+          ],
+          [
+            -117.3665797,
+            33.1737709
+          ],
+          [
+            -117.3672622,
+            33.1744393
+          ],
+          [
+            -117.367934,
+            33.1751302
+          ],
+          [
+            -117.3685759,
+            33.1758433
+          ],
+          [
+            -117.3691905,
+            33.1765719
+          ],
+          [
+            -117.3698421,
+            33.1772716
+          ],
+          [
+            -117.3705059,
+            33.1779626
+          ],
+          [
+            -117.3710583,
+            33.1787254
+          ],
+          [
+            -117.3717483,
+            33.1794044
+          ],
+          [
+            -117.3723265,
+            33.1801501
+          ],
+          [
+            -117.3730072,
+            33.1808375
+          ],
+          [
+            -117.3735914,
+            33.1815803
+          ],
+          [
+            -117.3742038,
+            33.182307
+          ],
+          [
+            -117.3748115,
+            33.1830366
+          ],
+          [
+            -117.375421,
+            33.1837652
+          ],
+          [
+            -117.3760893,
+            33.1844572
+          ],
+          [
+            -117.3767185,
+            33.1851734
+          ],
+          [
+            -117.3773583,
+            33.1858832
+          ],
+          [
+            -117.3779472,
+            33.1866245
+          ],
+          [
+            -117.3785638,
+            33.1873484
+          ],
+          [
+            -117.3791335,
+            33.1881011
+          ],
+          [
+            -117.3797726,
+            33.1888131
+          ],
+          [
+            -117.3804067,
+            33.1895282
+          ],
+          [
+            -117.3810431,
+            33.1902407
+          ],
+          [
+            -117.3817062,
+            33.1909383
+          ],
+          [
+            -117.3823803,
+            33.1916292
+          ],
+          [
+            -117.3830521,
+            33.1923206
+          ],
+          [
+            -117.3837843,
+            33.1929657
+          ],
+          [
+            -117.3844444,
+            33.1936649
+          ],
+          [
+            -117.3850203,
+            33.194389
+          ],
+          [
+            -117.3856305,
+            33.1951225
+          ],
+          [
+            -117.38625,
+            33.1958513
+          ],
+          [
+            -117.3868652,
+            33.1965733
+          ],
+          [
+            -117.387479,
+            33.1972976
+          ],
+          [
+            -117.3881197,
+            33.1980056
+          ],
+          [
+            -117.3887395,
+            33.198726
+          ],
+          [
+            -117.3893027,
+            33.1995052
+          ],
+          [
+            -117.3900277,
+            33.2001572
+          ],
+          [
+            -117.3907065,
+            33.2008525
+          ],
+          [
+            -117.391322,
+            33.2016031
+          ],
+          [
+            -117.3930568,
+            33.2027332
+          ],
+          [
+            -117.3936849,
+            33.2034505
+          ],
+          [
+            -117.3943519,
+            33.2041245
+          ],
+          [
+            -117.3949936,
+            33.2047964
+          ],
+          [
+            -117.3956954,
+            33.2054593
+          ],
+          [
+            -117.3964108,
+            33.2061293
+          ],
+          [
+            -117.3971947,
+            33.2067356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T033",
+        "x_raw_m": 13.78,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.363557,
+          33.170114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T034",
+        "x_raw_m": 13.05,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3641618,
+          33.1708445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T035",
+        "x_raw_m": 12.93,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3647698,
+          33.1715761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T036",
+        "x_raw_m": 13.43,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3654153,
+          33.1722848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T037",
+        "x_raw_m": 11.3,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3660387,
+          33.1730054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T038",
+        "x_raw_m": 13.41,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3666832,
+          33.1737058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T039",
+        "x_raw_m": 15.89,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3673274,
+          33.1744023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T040",
+        "x_raw_m": 23.2,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3680064,
+          33.1750911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T041",
+        "x_raw_m": 28.75,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3686698,
+          33.1757859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T042",
+        "x_raw_m": 54.16,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3692858,
+          33.1765063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T043",
+        "x_raw_m": 20.05,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3699434,
+          33.1772051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T044",
+        "x_raw_m": 18.0,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3705367,
+          33.1779436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T045",
+        "x_raw_m": 15.28,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.371116,
+          33.1786904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T046",
+        "x_raw_m": 18.84,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.371784,
+          33.1793832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T048",
+        "x_raw_m": 15.83,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3730174,
+          33.1808315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T049",
+        "x_raw_m": 15.89,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3736009,
+          33.1815746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T050",
+        "x_raw_m": 12.26,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3742142,
+          33.1823006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T051",
+        "x_raw_m": 11.9,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3748391,
+          33.1830197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T052",
+        "x_raw_m": 10.31,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3754734,
+          33.1837328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T053",
+        "x_raw_m": 7.66,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3761122,
+          33.1844428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T054",
+        "x_raw_m": 13.18,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3767767,
+          33.1851364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T055",
+        "x_raw_m": 10.31,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.377433,
+          33.1858362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T056",
+        "x_raw_m": 15.16,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3780258,
+          33.1865761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T057",
+        "x_raw_m": 14.04,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3786176,
+          33.1873157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T058",
+        "x_raw_m": 14.15,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3792289,
+          33.188043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T059",
+        "x_raw_m": 18.04,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3798673,
+          33.1887526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T060",
+        "x_raw_m": 25.83,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3805183,
+          33.1894533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T061",
+        "x_raw_m": 29.58,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3811594,
+          33.1901622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T062",
+        "x_raw_m": 33.87,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3817901,
+          33.1908789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T063",
+        "x_raw_m": 43.93,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3824757,
+          33.1915581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T064",
+        "x_raw_m": 61.09,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3832314,
+          33.1921848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T065",
+        "x_raw_m": 66.57,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3838949,
+          33.1928805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S017_T066",
+        "x_raw_m": 79.32,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3846119,
+          33.1935358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T000",
+        "x_raw_m": 57.76,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3851868,
+          33.1943092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T001",
+        "x_raw_m": 70.3,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3857754,
+          33.1950529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T002",
+        "x_raw_m": 69.0,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3864154,
+          33.195767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T003",
+        "x_raw_m": 58.65,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870503,
+          33.1964651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T004",
+        "x_raw_m": 70.75,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3876178,
+          33.1972102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T005",
+        "x_raw_m": 77.32,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.388275,
+          33.1979043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T006",
+        "x_raw_m": 79.02,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3889044,
+          33.1986045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T007",
+        "x_raw_m": 61.22,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3893898,
+          33.1994357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T008",
+        "x_raw_m": 19.16,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3901132,
+          33.2000875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T009",
+        "x_raw_m": 39.75,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3908677,
+          33.2007155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T010",
+        "x_raw_m": 318.61,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3917048,
+          33.2012708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S018_T011",
+        "x_raw_m": 334.55,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3926372,
+          33.2017416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T000",
+        "x_raw_m": 137.42,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3933239,
+          33.2025712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T001",
+        "x_raw_m": 143.85,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3938643,
+          33.2033417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T002",
+        "x_raw_m": 131.84,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3945386,
+          33.2039959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T003",
+        "x_raw_m": 150.39,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.395127,
+          33.2046811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T004",
+        "x_raw_m": 157.39,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3958218,
+          33.2053352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T005",
+        "x_raw_m": 133.83,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3965715,
+          33.2059606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "transect_id": "CA_S019_T006",
+        "x_raw_m": 128.06,
+        "z_tide_m": -0.079,
+        "z_water_m": 0.092,
+        "in_msl_050m": false,
+        "threshold_ndwi": 0.0,
+        "index_name": "MNDWI_SWIR1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3974975,
+          33.2064013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sensor": "Landsat 8/9 15.0m Pan (SWIR1)",
+        "sat_date": "2024-04-02",
+        "z_tide_m": -0.079,
+        "threshold_ndwi": 0.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -117.363557,
+            33.170114
+          ],
+          [
+            -117.3641618,
+            33.1708445
+          ],
+          [
+            -117.3647698,
+            33.1715761
+          ],
+          [
+            -117.3654153,
+            33.1722848
+          ],
+          [
+            -117.3660387,
+            33.1730054
+          ],
+          [
+            -117.3666832,
+            33.1737058
+          ],
+          [
+            -117.3673274,
+            33.1744023
+          ],
+          [
+            -117.3680064,
+            33.1750911
+          ],
+          [
+            -117.3686698,
+            33.1757859
+          ],
+          [
+            -117.3692858,
+            33.1765063
+          ],
+          [
+            -117.3699434,
+            33.1772051
+          ],
+          [
+            -117.3705367,
+            33.1779436
+          ],
+          [
+            -117.371116,
+            33.1786904
+          ],
+          [
+            -117.371784,
+            33.1793832
+          ],
+          [
+            -117.3730174,
+            33.1808315
+          ],
+          [
+            -117.3736009,
+            33.1815746
+          ],
+          [
+            -117.3742142,
+            33.1823006
+          ],
+          [
+            -117.3748391,
+            33.1830197
+          ],
+          [
+            -117.3754734,
+            33.1837328
+          ],
+          [
+            -117.3761122,
+            33.1844428
+          ],
+          [
+            -117.3767767,
+            33.1851364
+          ],
+          [
+            -117.377433,
+            33.1858362
+          ],
+          [
+            -117.3780258,
+            33.1865761
+          ],
+          [
+            -117.3786176,
+            33.1873157
+          ],
+          [
+            -117.3792289,
+            33.188043
+          ],
+          [
+            -117.3798673,
+            33.1887526
+          ],
+          [
+            -117.3805183,
+            33.1894533
+          ],
+          [
+            -117.3811594,
+            33.1901622
+          ],
+          [
+            -117.3817901,
+            33.1908789
+          ],
+          [
+            -117.3824757,
+            33.1915581
+          ],
+          [
+            -117.3832314,
+            33.1921848
+          ],
+          [
+            -117.3838949,
+            33.1928805
+          ],
+          [
+            -117.3846119,
+            33.1935358
+          ],
+          [
+            -117.3851868,
+            33.1943092
+          ],
+          [
+            -117.3857754,
+            33.1950529
+          ],
+          [
+            -117.3864154,
+            33.195767
+          ],
+          [
+            -117.3870503,
+            33.1964651
+          ],
+          [
+            -117.3876178,
+            33.1972102
+          ],
+          [
+            -117.388275,
+            33.1979043
+          ],
+          [
+            -117.3889044,
+            33.1986045
+          ],
+          [
+            -117.3893898,
+            33.1994357
+          ],
+          [
+            -117.3901132,
+            33.2000875
+          ],
+          [
+            -117.3908677,
+            33.2007155
+          ],
+          [
+            -117.3917048,
+            33.2012708
+          ],
+          [
+            -117.3926372,
+            33.2017416
+          ],
+          [
+            -117.3933239,
+            33.2025712
+          ],
+          [
+            -117.3938643,
+            33.2033417
+          ],
+          [
+            -117.3945386,
+            33.2039959
+          ],
+          [
+            -117.395127,
+            33.2046811
+          ],
+          [
+            -117.3958218,
+            33.2053352
+          ],
+          [
+            -117.3965715,
+            33.2059606
+          ],
+          [
+            -117.3974975,
+            33.2064013
           ]
         ]
       }

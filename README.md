@@ -1,10 +1,10 @@
-# GIST 250 Interactive Geoportal - Coastal Change Monitoring
+# GIST 250 Interactive Geoportal — Multi-Sensor Coastal Shoreline Monitoring (`Modelo v3.1`)
 
 [![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub%20Pages-blue.svg)](https://jnrojasc.github.io/gist250-geoportal/)
 [![UCSC Coastal Systems](https://img.shields.io/badge/UCSC-Coastal%20Systems-005A9C.svg)](https://www.ucsc.edu/)
-[![Sensors](https://img.shields.io/badge/Sensors-PlanetScope%20%2B%20Sentinel--2-success.svg)](#data-sources)
+[![Sensors](https://img.shields.io/badge/Sensors-PlanetScope%203m%20%2B%20Sentinel--2%2010m%20%2B%20Landsat%2015%2F30m-success.svg)](#data-sources)
 
-Interactive web-based visualization platform for coastal change monitoring at **Oceanside, California** during the 2023–2024 El Niño winter. Features high-resolution PlanetScope satellite integration (~3 m), Sentinel-2 baseline cross-validation, automated cloud/marine layer screening, USGS transect-based shoreline tracking, and real-time event metrics.
+Interactive web-based visualization platform for blind multi-sensor shoreline monitoring at **Oceanside, California** during the 2023–2024 El Niño winter (`Modelo v3.1`). Decouples **Problem 1** (instantaneous optical waterline localization across PlanetScope `3.0 m` SR, Sentinel-2 `10.0 m` SWIR1, and Landsat 8/9 `15/30 m` SWIR1, validated directly against 3D Scripps RTK-GPS beach profiles at instantaneous water elevation `z_water` with **`6.07 m` 3-m RMSE [`3.40 m` ≤ 66 h]**) from **Problem 2** (linear beach-slope `1/tan β` projection across flat sand terraces), and enables **slope-free operational Near-MSL filtering (`|z_tide − 0.774 m| ≤ 0.50 m`, `27` winter dates, `−45%` spread)**.
 
 Live Geoportal: [https://jnrojasc.github.io/gist250-geoportal/](https://jnrojasc.github.io/gist250-geoportal/)
 

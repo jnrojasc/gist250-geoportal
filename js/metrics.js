@@ -82,28 +82,28 @@ class MetricsDashboard {
             type: 'bar',
             data: {
                 labels: [
-                    '0. Baseline (Global Otsu)',
-                    '1. Step 1 (CoastSat Corridor + Foam Mask)',
-                    '2. Step 2 (+ Local AROSICS Coreg)',
-                    '3/4. Step 3/4 (+ CDIP 045 Wave & CoastSat.slope)'
+                    'PlanetScope 3.0 m SR',
+                    'Sentinel-2 10.0 m SWIR1',
+                    'Landsat 8/9 15 m Pan',
+                    'Apr 02 Sub-MLLW (−0.10 m)'
                 ],
                 datasets: [
                     {
-                        label: 'PlanetScope (3m) RMSE (m)',
-                        data: [71.91, 20.07, 19.61, 16.71],
-                        backgroundColor: '#005A9C',
+                        label: 'Problem 1: Direct at z_water (0 tan β)',
+                        data: [6.07, 10.90, 15.10, 8.95],
+                        backgroundColor: '#0C6B8A',
                         borderRadius: 4
                     },
                     {
-                        label: 'Sentinel-2 (10m) RMSE (m)',
-                        data: [40.72, 19.08, 19.08, 12.45],
-                        backgroundColor: '#00b5d8',
+                        label: 'Problem 2: Linear MHW Slope Proj. (1/tan β)',
+                        data: [20.21, 15.02, 31.03, 36.42],
+                        backgroundColor: '#C2410C',
                         borderRadius: 4
                     },
                     {
-                        label: 'Landsat 30m CA Lit. Benchmark',
-                        data: [24.5, 24.5, 24.5, 24.5],
-                        backgroundColor: '#cbd5e0',
+                        label: 'Near-MSL / Modal ±0.50m (0 tan β)',
+                        data: [3.74, 7.18, 7.23, null],
+                        backgroundColor: '#15803D',
                         borderRadius: 4
                     }
                 ]
@@ -115,18 +115,18 @@ class MetricsDashboard {
                     legend: {
                         display: true,
                         position: 'top',
-                        labels: { boxWidth: 10, font: { size: 10 } }
+                        labels: { boxWidth: 10, font: { size: 9.5 } }
                     },
                     tooltip: {
                         callbacks: {
-                            label: c => `${c.dataset.label}: ${c.parsed.y} m RMSE vs. RTK-GPS`
+                            label: c => `${c.dataset.label}: ${c.parsed.y} m vs. 3D Scripps RTK`
                         }
                     }
                 },
                 scales: {
                     y: {
                         beginAtZero: true,
-                        title: { display: true, text: 'MHW RMSE vs. Scripps RTK (m)', font: { size: 10 } }
+                        title: { display: true, text: 'RMSE vs. 3D Scripps RTK-GPS (m)', font: { size: 10 } }
                     },
                     x: {
                         ticks: { font: { size: 9 } }
@@ -224,8 +224,8 @@ class MetricsDashboard {
                 <td><strong>${r.sensor}</strong></td>
                 <td>${r.stage}</td>
                 <td>${r.n_pairs}</td>
-                <td>${r.bias_mhw_m > 0 ? '+' : ''}${r.bias_mhw_m} m</td>
-                <td><strong>${r.rmse_mhw_m} m</strong></td>
+                <td><strong>${r.rmse_raw_m} m</strong></td>
+                <td>${r.rmse_mhw_m} m</td>
                 <td>${r.mae_mhw_m} m</td>
             </tr>
         `
@@ -237,14 +237,14 @@ class MetricsDashboard {
         const sel = document.getElementById('transect-select');
         if (!sel || transectIds.length === 0) return;
 
-        // Prioritize transects that have rich RTK + PS + S2 observations
         const preferred = 'CA_S017_T042';
         sel.innerHTML = transectIds
             .map(tid => {
                 const prof = this.transectProfiles[tid];
                 const nRtk = prof?.rtk_surveys?.length || 0;
                 const nPs = prof?.ps_observations?.length || 0;
-                const badge = nRtk > 0 ? ` (${nRtk} RTK, ${nPs} PS)` : '';
+                const nLs = prof?.ls_observations?.length || 0;
+                const badge = nRtk > 0 ? ` (${nRtk} RTK · ${nPs} PS · ${nLs} LS)` : '';
                 return `<option value="${tid}" ${tid === preferred ? 'selected' : ''}>${tid}${badge}</option>`;
             })
             .join('');
@@ -255,37 +255,46 @@ class MetricsDashboard {
     renderTransectInspector(transectId) {
         const prof = this.transectProfiles[transectId];
         if (!prof) return;
+        this.currentTransectId = transectId;
 
         const sel = document.getElementById('transect-select');
         if (sel && sel.value !== transectId) sel.value = transectId;
 
-        // Collect all unique dates across RTK, PS, S2
+        const tideFilter = document.getElementById('tide-filter-select')?.value || 'all';
+        const passFilter = obs => (tideFilter === 'msl_050m' ? Boolean(obs.in_msl_050m) : true);
+
+        const psList = (prof.ps_observations || []).filter(passFilter);
+        const s2List = (prof.s2_observations || []).filter(passFilter);
+        const lsList = (prof.ls_observations || []).filter(passFilter);
+
         const dateSet = new Set();
         (prof.rtk_surveys || []).forEach(r => dateSet.add(r.survey_date));
-        (prof.ps_observations || []).forEach(r => dateSet.add(r.sat_date));
-        (prof.s2_observations || []).forEach(r => dateSet.add(r.sat_date));
+        psList.forEach(r => dateSet.add(r.sat_date));
+        s2List.forEach(r => dateSet.add(r.sat_date));
+        lsList.forEach(r => dateSet.add(r.sat_date));
         const allDates = Array.from(dateSet).sort();
 
         const rtkMap = {};
         (prof.rtk_surveys || []).forEach(r => {
-            rtkMap[r.survey_date] = r.insitu_mhw_m;
+            rtkMap[r.survey_date] = tideFilter === 'msl_050m'
+                ? (r.insitu_msl_m ?? r.insitu_mhw_m)
+                : (r.insitu_mhw_m ?? r.insitu_msl_m);
         });
 
         const psMap = {};
-        (prof.ps_observations || []).forEach(r => {
-            psMap[r.sat_date] = r.x_mhw_m;
-        });
+        psList.forEach(r => { psMap[r.sat_date] = r.x_raw_m ?? r.x_mhw_m; });
 
         const s2Map = {};
-        (prof.s2_observations || []).forEach(r => {
-            s2Map[r.sat_date] = r.x_mhw_m;
-        });
+        s2List.forEach(r => { s2Map[r.sat_date] = r.x_raw_m ?? r.x_mhw_m; });
+
+        const lsMap = {};
+        lsList.forEach(r => { lsMap[r.sat_date] = r.x_raw_m ?? r.x_mhw_m; });
 
         if (this.transectProfileChart) {
             this.transectProfileChart.data.labels = allDates;
             this.transectProfileChart.data.datasets = [
                 {
-                    label: 'Scripps RTK-GPS Truth (MHW)',
+                    label: tideFilter === 'msl_050m' ? '3D Scripps RTK (MSL)' : '3D Scripps RTK (MHW)',
                     data: allDates.map(d => rtkMap[d] ?? null),
                     borderColor: '#d69e2e',
                     backgroundColor: '#FFCC00',
@@ -294,16 +303,16 @@ class MetricsDashboard {
                     spanGaps: true
                 },
                 {
-                    label: 'PlanetScope 3m (MHW)',
+                    label: 'PlanetScope 3m (x_raw)',
                     data: allDates.map(d => psMap[d] ?? null),
                     borderColor: '#005A9C',
                     backgroundColor: '#0077C4',
-                    pointRadius: 5,
+                    pointRadius: 4.5,
                     borderWidth: 2,
                     spanGaps: true
                 },
                 {
-                    label: 'Sentinel-2 10m (MHW)',
+                    label: 'Sentinel-2 10m (x_raw)',
                     data: allDates.map(d => s2Map[d] ?? null),
                     borderColor: '#00b5d8',
                     backgroundColor: '#00d2d3',
@@ -313,19 +322,28 @@ class MetricsDashboard {
                     spanGaps: true
                 },
                 {
-                    label: `Landsat/USGS Ref (x_ref = ${prof.usgs_ref_m ?? 'N/A'} m)`,
+                    label: 'Landsat 8/9 15m (x_raw)',
+                    data: allDates.map(d => lsMap[d] ?? null),
+                    borderColor: '#dd6b20',
+                    backgroundColor: '#ed8936',
+                    borderDash: [2, 3],
+                    pointRadius: 4.5,
+                    borderWidth: 2,
+                    spanGaps: true
+                },
+                {
+                    label: `USGS Baseline (x_ref = ${prof.usgs_ref_m ?? 'N/A'} m)`,
                     data: allDates.map(() => prof.usgs_ref_m ?? null),
                     borderColor: '#718096',
                     borderDash: [6, 6],
                     pointRadius: 0,
-                    borderWidth: 1.5,
+                    borderWidth: 1.4,
                     fill: false
                 }
             ];
             this.transectProfileChart.update();
         }
 
-        // Update RTK summary badges
         const elRef = document.getElementById('inspector-xref');
         const elSlope = document.getElementById('inspector-slope');
         const elExcursion = document.getElementById('inspector-excursion');
@@ -335,42 +353,28 @@ class MetricsDashboard {
             elExcursion.textContent = prof.stl_seasonal_excursion_m ? `${prof.stl_seasonal_excursion_m} m` : 'N/A';
         }
 
-        // Populate RTK-GPS measurements table for this transect
         const rtkTbody = document.getElementById('rtk-transect-tbody');
         if (rtkTbody) {
-            const psBySurvey = {};
-            (prof.ps_observations || []).forEach(p => {
-                if (p.survey_date) psBySurvey[p.survey_date] = p;
-            });
-            const s2BySurvey = {};
-            (prof.s2_observations || []).forEach(s => {
-                if (s.survey_date) s2BySurvey[s.survey_date] = s;
-            });
-
             if (!prof.rtk_surveys || prof.rtk_surveys.length === 0) {
-                rtkTbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#718096;">No direct RTK-GPS Wheelie profile recorded on this transect (click a highlighted transect such as CA_S017_T042, CA_S018_T001, or CA_S019_T001).</td></tr>`;
+                rtkTbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#718096;">No direct 3D RTK-GPS Wheelie profile recorded on this transect (select CA_S017_T042, CA_S018_T001, or CA_S019_T001).</td></tr>`;
             } else {
+                const fmtCell = m => {
+                    if (!m) return '—';
+                    const err = m.res_direct_m !== null && m.res_direct_m !== undefined ? m.res_direct_m : m.res_mhw_m;
+                    const errTxt = err !== null && err !== undefined ? `${err > 0 ? '+' : ''}${err} m` : 'span';
+                    return `${m.x_raw_m} m <small>(${errTxt}, ${m.sat_date.slice(5)})</small>`;
+                };
                 rtkTbody.innerHTML = prof.rtk_surveys
-                    .map(r => {
-                        const psMatch = psBySurvey[r.survey_date];
-                        const s2Match = s2BySurvey[r.survey_date];
-                        const psText = psMatch
-                            ? `${psMatch.x_mhw_m} m <small>(${psMatch.res_mhw_m > 0 ? '+' : ''}${psMatch.res_mhw_m} m, ${psMatch.sat_date.slice(5)})</small>`
-                            : '—';
-                        const s2Text = s2Match
-                            ? `${s2Match.x_mhw_m} m <small>(${s2Match.res_mhw_m > 0 ? '+' : ''}${s2Match.res_mhw_m} m, ${s2Match.sat_date.slice(5)})</small>`
-                            : '—';
-                        return `
+                    .map(r => `
                         <tr>
                             <td><strong>${r.survey_date}</strong></td>
-                            <td><strong>${r.insitu_mhw_m} m</strong></td>
-                            <td>${r.n_points} pts</td>
-                            <td>${r.slope_tan_beta ?? '—'}</td>
-                            <td>${psText}</td>
-                            <td>${s2Text}</td>
+                            <td><strong>${r.insitu_mhw_m ?? '—'} m</strong></td>
+                            <td>${r.n_points}</td>
+                            <td>${fmtCell(r.ps_match)}</td>
+                            <td>${fmtCell(r.s2_match)}</td>
+                            <td>${fmtCell(r.ls_match)}</td>
                         </tr>
-                    `;
-                    })
+                    `)
                     .join('');
             }
         }

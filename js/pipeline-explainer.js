@@ -39,29 +39,29 @@ class PipelineExplainer {
             {
                 number: 4,
                 title: '4. Sub-pixel Waterline',
-                tool: 'Marching squares contour · Otsu / Weighted-peaks',
-                whatWeAdd: 'Sub-pixel waterline extraction constrained to active foreshore',
-                geoProductTitle: 'Instantaneous Sub-Pixel Waterlines (x_raw) at Overpass Tide',
-                geoProductExplanation: 'Shows the raw wet/dry boundary (x_raw) extracted at the exact satellite overpass timestamp for both PlanetScope (3 m) and Sentinel-2 (10 m) during high tide (+1.61 m) and low tide (-0.08 m).',
-                technical: 'Marching squares iso-value contouring along the thresholded NDWI surface intersects each of the 55 shore-normal USGS transects to record raw cross-shore distance x_raw (m from back-beach origin).'
+                tool: 'Marching squares · PS NEG_NDWI + CoastSat SWIR1 (S2 & L8/9)',
+                whatWeAdd: 'Problem 1: Multi-sensor waterline extraction across nested 3/10/15/30 m grids',
+                geoProductTitle: 'Instantaneous Multi-Sensor Waterlines (x_raw) at Overpass Water Level',
+                geoProductExplanation: 'Shows the raw wet/dry boundary (x_raw) extracted blind at overpass timestamp across PlanetScope (3 m SR), Sentinel-2 (10 m SWIR1), and pansharpened Landsat 8/9 (15 m SWIR1), yielding 49 unique clear winter dates.',
+                technical: 'Applies Green II − NIR (NEG_NDWI) on 3-m SuperDove alongside SHA-256-verified 20-feature CoastSat SWIR1 classifiers on nested 10/15/30-m grids inside a tide-centered ±50 m corridor.'
             },
             {
                 number: 5,
-                title: '5. Tidal + Wave Correction',
-                tool: 'NOAA Tide + CDIP 045 Waves + CoastSat.slope',
-                whatWeAdd: 'Stockdon R2 wave setup/runup + unsupervised CoastSat.slope per transect',
-                geoProductTitle: 'Horizontal Tide + Wave Shift Vectors (x_raw → x_MHW) & Foreshore Slopes',
-                geoProductExplanation: 'Visualizes the cross-shore horizontal correction vector Δx = (z_tide + dz_wave - z_MHW) / tan(β) using CDIP Station 045 (NDBC 46224) half-hourly wave records and per-transect CoastSat.slope.',
-                technical: 'Integrates 10,678 CDIP 045 wave records (mean Hs = 1.00 m, max Hs = 3.19 m) with Stockdon et al. (2006) wave setup/runup and Vos et al. (2020) CoastSat.slope (0.020 <= tan_beta <= 0.200).'
+                title: '5. Near-MSL Ops vs. Slope',
+                tool: 'Near-MSL Tide Filter (|z − 0.774 m| ≤ 0.50 m) vs. Linear tan β',
+                whatWeAdd: 'Decouples Problem 1 (waterline placement) from Problem 2 (sand-terrace slope bias)',
+                geoProductTitle: 'Sub-MLLW Flat-Terrace Slope Artifact (x_raw vs. Linear x_MHW Shift)',
+                geoProductExplanation: 'Demonstrates on the Apr 2, 2024 sub-MLLW pass (−0.10 m NAVD88) why direct waterline placement succeeds (8.95 m RMSE at z_water) while linear 1/tan β projection to MHW creates a +27.5 m terrace artifact (36.42 m RMSE).',
+                technical: 'Operational exploitation filters passes near Mean Sea Level (+0.774 m ± 0.50 m), retaining 27 multi-sensor dates (3.9/mo) and cutting tidal spread −45% with zero tan β assumptions.'
             },
             {
                 number: 6,
-                title: '6. Validate vs. Ground Truth',
-                tool: 'Scripps RTK-GPS Wheelie + USGS / Landsat / S2 / PS (All 6 Surveys)',
-                whatWeAdd: 'Head-to-head multi-sensor validation across all 6 winter RTK-GPS surveys',
-                geoProductTitle: '4-Way Shoreline Overlay: Scripps RTK-GPS vs. PS vs. S2 vs. Landsat',
-                geoProductExplanation: 'Simultaneously maps (1) Scripps RTK-GPS ground-truth MHW surveys, (2) PlanetScope 3 m v4 MHW shorelines, (3) Sentinel-2 10 m v4 MHW shorelines, and (4) the Landsat/USGS historical baseline across all 6 valid survey dates (Nov 2023 – Apr 2024).',
-                technical: 'Evaluated across all 6 valid Scripps RTK-GPS surveys: Sentinel-2 v4 achieves RMSE = 12.45 m (MAE = 7.44 m); PlanetScope v4 achieves RMSE = 16.71 m across all 6 surveys (5.8 m MAE at mid/high tide).'
+                title: '6. Direct 3D RTK Validation',
+                tool: '3D Scripps RTK-GPS Profiles (z_water) + PS 3m + S2 10m + L8/9 15m',
+                whatWeAdd: 'Blind direct validation at instantaneous z_water across all 6 winter RTK surveys',
+                geoProductTitle: '4-Constellation Direct Overlay: 3D RTK (z_water) vs. PS 3m vs. S2 10m vs. Landsat 15m',
+                geoProductExplanation: 'Simultaneously maps 3D Scripps RTK-GPS beach profiles interpolated at z_water against PlanetScope 3 m, Sentinel-2 10 m, and Landsat 8/9 15 m waterlines across all 6 valid winter surveys (Nov 2023 – Apr 2024).',
+                technical: 'Evaluated blind at z_water (≤72 h, zero 1/tan β projection): PlanetScope 3 m achieves 6.07 m RMSE (3.40 m ≤66 h), outperforming Sentinel-2 10 m (10.90 m) and Landsat 8/9 15/30 m (15.10 / 14.96 m).'
             },
             {
                 number: 7,

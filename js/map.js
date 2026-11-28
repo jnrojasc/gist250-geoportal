@@ -323,23 +323,27 @@ class GeoportalMap {
                 <span class="legend-item"><i style="background:#FFCC00;height:3px"></i> Historical Landsat/USGS Baseline (x_ref)</span>
             `;
         } else if (stepNum === 4) {
-            // Step 4: Instantaneous Sub-Pixel Waterlines (x_raw)
+            // Step 4: Instantaneous Sub-Pixel Waterlines (x_raw) across PS 3m, S2 10m, Landsat 15m
             if (allData.step4RawWaterlines) {
                 const rawLayer = L.geoJSON(allData.step4RawWaterlines, {
                     style: f => {
-                        const isPS = f.properties.sensor.includes('PlanetScope');
+                        const s = f.properties.sensor || '';
+                        const isPS = s.includes('PlanetScope');
+                        const isLS = s.includes('Landsat');
                         const isHighTide = f.properties.z_tide_m > 0.5;
                         return {
-                            color: isPS ? (isHighTide ? '#0077C4' : '#38b2ac') : '#f6ad55',
+                            color: isPS ? (isHighTide ? '#0077C4' : '#38b2ac') : (isLS ? '#ed8936' : '#00d2d3'),
                             weight: isPS ? 3 : 2.5,
-                            dashArray: isPS ? null : '5,4'
+                            dashArray: isPS ? null : (isLS ? '2,4' : '5,4')
                         };
                     },
                     pointToLayer: (f, latlng) => {
-                        const isPS = f.properties.sensor.includes('PlanetScope');
+                        const s = f.properties.sensor || '';
+                        const isPS = s.includes('PlanetScope');
+                        const isLS = s.includes('Landsat');
                         return L.circleMarker(latlng, {
                             radius: 4,
-                            fillColor: isPS ? '#0077C4' : '#f6ad55',
+                            fillColor: isPS ? '#0077C4' : (isLS ? '#ed8936' : '#00d2d3'),
                             color: '#fff',
                             weight: 1,
                             fillOpacity: 0.9
@@ -359,80 +363,84 @@ class GeoportalMap {
                             ${p.transect_id ? `<div class="popup-row"><span class="prop-name">Transect:</span><span class="prop-val">${p.transect_id}</span></div>` : ''}
                             ${p.x_raw_m !== undefined ? `<div class="popup-row"><span class="prop-name">Raw Waterline (x_raw):</span><span class="prop-val">${p.x_raw_m} m</span></div>` : ''}
                             <div class="popup-row"><span class="prop-name">Overpass Tide (z_tide):</span><span class="prop-val">${p.z_tide_m} m NAVD88</span></div>
-                            <div class="popup-row"><span class="prop-name">NDWI Threshold:</span><span class="prop-val">${p.threshold_ndwi}</span></div>
+                            <div class="popup-row"><span class="prop-name">Near-MSL ±0.50m Ops:</span><span class="prop-val">${p.in_msl_050m ? '✅ Retained' : 'Filtered Out'}</span></div>
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(rawLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#0077C4;height:3px"></i> PlanetScope x_raw (High Tide +1.61 m)</span>
-                <span class="legend-item"><i style="background:#38b2ac;height:3px"></i> PlanetScope x_raw (Low Tide -0.08 m)</span>
-                <span class="legend-item"><i style="background:#f6ad55;height:3px"></i> Sentinel-2 x_raw (10 m)</span>
+                <span class="legend-item"><i style="background:#0077C4;height:3px"></i> PS 3m x_raw (High Tide +1.64 m)</span>
+                <span class="legend-item"><i style="background:#38b2ac;height:3px"></i> PS 3m x_raw (Sub-MLLW −0.10 m)</span>
+                <span class="legend-item"><i style="background:#00d2d3;height:3px"></i> S2 10m x_raw (SWIR1)</span>
+                <span class="legend-item"><i style="background:#ed8936;height:3px"></i> Landsat 15m Pan x_raw</span>
             `;
         } else if (stepNum === 5) {
-            // Step 5: Tidal Correction Vectors (x_raw -> x_mhw)
+            // Step 5: Decoupled Problem 1 (x_raw at z_water) vs Problem 2 (Linear 1/tan β MHW Shift)
             if (allData.step5TidalCorrection) {
                 const tidalLayer = L.geoJSON(allData.step5TidalCorrection, {
-                    style: f => {
-                        const isHighTide = f.properties.z_tide_m > 1.344;
-                        return {
-                            color: isHighTide ? '#3182ce' : '#e53e3e',
-                            weight: 4,
-                            opacity: 0.9
-                        };
-                    },
+                    style: () => ({
+                        color: '#e53e3e',
+                        weight: 3.5,
+                        opacity: 0.9
+                    }),
                     onEachFeature: (f, l) => {
                         const p = f.properties;
                         const cRaw = f.geometry.coordinates[0];
                         const cMhw = f.geometry.coordinates[1];
-                        const mhwDot = L.circleMarker([cMhw[1], cMhw[0]], {
+                        const rawDot = L.circleMarker([cRaw[1], cRaw[0]], {
                             radius: 4.5,
-                            fillColor: '#28a745',
+                            fillColor: '#0C6B8A',
                             color: '#fff',
                             weight: 1.5,
                             fillOpacity: 1
                         });
+                        const mhwDot = L.circleMarker([cMhw[1], cMhw[0]], {
+                            radius: 4,
+                            fillColor: '#C2410C',
+                            color: '#fff',
+                            weight: 1,
+                            fillOpacity: 0.95
+                        });
                         const popup = `
-                            <div class="popup-title">📐 Step 5: Tidal Correction (${p.transect_id})</div>
-                            <div class="popup-row"><span class="prop-name">Overpass Date:</span><span class="prop-val">${p.sat_date}</span></div>
-                            <div class="popup-row"><span class="prop-name">Overpass Tide (z_tide):</span><span class="prop-val">${p.z_tide_m} m (MHW = 1.344 m)</span></div>
-                            <div class="popup-row"><span class="prop-name">Foreshore Slope (tan β):</span><span class="prop-val">${p.tan_beta} ${p.insitu_tan_beta ? `(RTK: ${p.insitu_tan_beta})` : ''}</span></div>
-                            <div class="popup-row"><span class="prop-name">Raw Position (x_raw):</span><span class="prop-val">${p.x_raw_m} m</span></div>
-                            <div class="popup-row"><span class="prop-name">Tidal Shift (Δx):</span><span class="prop-val">${p.dx_tidal_m > 0 ? '+' : ''}${p.dx_tidal_m} m</span></div>
-                            <div class="popup-row"><span class="prop-name">Corrected MHW (x_MHW):</span><span class="prop-val">${p.x_mhw_m} m</span></div>
+                            <div class="popup-title">📐 Step 5: Direct z_water vs. Linear Slope (${p.transect_id})</div>
+                            <div class="popup-row"><span class="prop-name">Pass Date / Tide:</span><span class="prop-val">${p.sat_date} (${p.z_tide_m} m NAVD88)</span></div>
+                            <div class="popup-row"><span class="prop-name">Raw Waterline (x_raw):</span><span class="prop-val">${p.x_raw_m} m</span></div>
+                            <div class="popup-row"><span class="prop-name">Direct Error at z_water:</span><span class="prop-val">${p.error_direct_m !== null && p.error_direct_m !== undefined ? `${p.error_direct_m > 0 ? '+' : ''}${p.error_direct_m} m` : 'Out of span'}</span></div>
+                            <div class="popup-row"><span class="prop-name">Linear MHW Shift (1/tan β):</span><span class="prop-val">${p.dx_tidal_m > 0 ? '+' : ''}${p.dx_tidal_m} m</span></div>
+                            <div class="popup-row"><span class="prop-name">MHW Proj. Error:</span><span class="prop-val">${p.error_mhw_m !== null && p.error_mhw_m !== undefined ? `${p.error_mhw_m > 0 ? '+' : ''}${p.error_mhw_m} m` : '—'}</span></div>
                         `;
                         l.bindPopup(popup);
+                        rawDot.bindPopup(popup);
                         mhwDot.bindPopup(popup);
                         l.on('click', () => {
                             if (this.onTransectClick) this.onTransectClick(p.transect_id);
                         });
+                        this.activeProductGroup.addLayer(rawDot);
                         this.activeProductGroup.addLayer(mhwDot);
                     }
                 });
                 this.activeProductGroup.addLayer(tidalLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#3182ce;height:3px"></i> High-Tide Seaward Shift (+Δx)</span>
-                <span class="legend-item"><i style="background:#e53e3e;height:3px"></i> Low-Tide Landward Shift (-Δx)</span>
-                <span class="legend-item"><i style="background:#28a745;border-radius:50%"></i> Final MHW Position (1.344 m)</span>
+                <span class="legend-item"><i style="background:#0C6B8A;border-radius:50%"></i> Problem 1: Direct x_raw (8.95 m RMSE)</span>
+                <span class="legend-item"><i style="background:#e53e3e;height:3px"></i> Linear 1/tan β Terrace Extrapolation</span>
+                <span class="legend-item"><i style="background:#C2410C;border-radius:50%"></i> Problem 2: MHW Offset (36.42 m RMSE)</span>
             `;
         } else if (stepNum === 6) {
-            // Step 6: 4-Way Validation Overlay (Scripps RTK-GPS vs PlanetScope vs Sentinel-2 vs Landsat/USGS Ref)
-            // 1. Add Landsat/USGS Reference Shoreline (x_ref)
+            // Step 6: 4-Constellation Direct Overlay (3D Scripps RTK at z_water vs PS 3m vs S2 10m vs Landsat 15m)
             if (allData.step3RefBuffer) {
                 const refLine = L.geoJSON(allData.step3RefBuffer, {
                     filter: f => f.properties.layer_type === 'landsat_usgs_ref_line',
                     style: {
                         color: '#cbd5e0',
-                        weight: 2.5,
+                        weight: 2,
                         dashArray: '6,6',
-                        opacity: 0.9
+                        opacity: 0.75
                     }
                 });
                 this.activeProductGroup.addLayer(refLine);
             }
-            // 2. Add RTK-GPS, PlanetScope MHW, and Sentinel-2 MHW for selected survey window
             if (allData.step6RtkValidation) {
                 const targetDate = this.currentSurveyDate || '2024-02-09';
                 const valLayer = L.geoJSON(allData.step6RtkValidation, {
@@ -445,6 +453,7 @@ class GeoportalMap {
                         if (grp === 'rtk_gps_line') return { color: '#FFCC00', weight: 3.5, opacity: 0.95 };
                         if (grp === 'planetscope_mhw_line') return { color: '#0077C4', weight: 3, opacity: 0.95 };
                         if (grp === 'sentinel2_mhw_line') return { color: '#00d2d3', weight: 2.5, dashArray: '5,4', opacity: 0.9 };
+                        if (grp === 'landsat_mhw_line') return { color: '#ed8936', weight: 2.2, dashArray: '2,4', opacity: 0.9 };
                         return { color: '#fff', weight: 2 };
                     },
                     pointToLayer: (f, latlng) => {
@@ -452,7 +461,8 @@ class GeoportalMap {
                         let fill = '#FFCC00';
                         let radius = 5.5;
                         if (grp === 'planetscope_mhw') { fill = '#0077C4'; radius = 4.5; }
-                        else if (grp === 'sentinel2_mhw') { fill = '#00d2d3'; radius = 4.5; }
+                        else if (grp === 'sentinel2_mhw') { fill = '#00d2d3'; radius = 4.2; }
+                        else if (grp === 'landsat_mhw') { fill = '#ed8936'; radius = 4.0; }
                         return L.circleMarker(latlng, {
                             radius,
                             fillColor: fill,
@@ -471,22 +481,22 @@ class GeoportalMap {
                         l.bindPopup(`
                             <div class="popup-title">🎯 ${p.source}</div>
                             <div class="popup-row"><span class="prop-name">Survey Window:</span><span class="prop-val">${p.survey_date}</span></div>
-                            ${p.sat_date ? `<div class="popup-row"><span class="prop-name">Satellite Overpass:</span><span class="prop-val">${p.sat_date}</span></div>` : ''}
+                            ${p.sat_date ? `<div class="popup-row"><span class="prop-name">Satellite Overpass:</span><span class="prop-val">${p.sat_date} (${p.z_water_m ?? '—'} m)</span></div>` : ''}
                             ${p.transect_id ? `<div class="popup-row"><span class="prop-name">Transect:</span><span class="prop-val">${p.transect_id}</span></div>` : ''}
-                            ${p.x_mhw_m !== undefined ? `<div class="popup-row"><span class="prop-name">MHW Position:</span><span class="prop-val">${p.x_mhw_m} m</span></div>` : ''}
-                            ${p.rtk_mhw_m !== undefined ? `<div class="popup-row"><span class="prop-name">RTK-GPS Truth:</span><span class="prop-val">${p.rtk_mhw_m} m</span></div>` : ''}
-                            ${p.residual_mhw_m !== undefined ? `<div class="popup-row"><span class="prop-name">Satellite Error (Res):</span><span class="prop-val">${p.residual_mhw_m > 0 ? '+' : ''}${p.residual_mhw_m} m</span></div>` : ''}
-                            ${p.n_points ? `<div class="popup-row"><span class="prop-name">RTK GPS Points:</span><span class="prop-val">${p.n_points} pts (tan β = ${p.slope_tan_beta || 'N/A'})</span></div>` : ''}
+                            ${p.x_mhw_m !== undefined && p.x_mhw_m !== null ? `<div class="popup-row"><span class="prop-name">Cross-Shore Position:</span><span class="prop-val">${p.x_mhw_m} m</span></div>` : ''}
+                            ${p.rtk_mhw_m !== undefined && p.rtk_mhw_m !== null ? `<div class="popup-row"><span class="prop-name">3D RTK at z_water:</span><span class="prop-val">${p.rtk_mhw_m} m</span></div>` : ''}
+                            ${p.residual_mhw_m !== undefined && p.residual_mhw_m !== null ? `<div class="popup-row"><span class="prop-name">Direct Error (z_water):</span><span class="prop-val">${p.residual_mhw_m > 0 ? '+' : ''}${p.residual_mhw_m} m</span></div>` : ''}
+                            ${p.n_points ? `<div class="popup-row"><span class="prop-name">3D RTK Points:</span><span class="prop-val">${p.n_points} pts (tan β = ${p.slope_tan_beta || 'N/A'})</span></div>` : ''}
                         `);
                     }
                 });
                 this.activeProductGroup.addLayer(valLayer);
             }
             legendHtml = `
-                <span class="legend-item"><i style="background:#FFCC00;border:1px solid #000;border-radius:50%"></i> Scripps RTK-GPS Truth</span>
-                <span class="legend-item"><i style="background:#0077C4;border-radius:50%"></i> PlanetScope (3m) MHW</span>
-                <span class="legend-item"><i style="background:#00d2d3;border-radius:50%"></i> Sentinel-2 (10m) MHW</span>
-                <span class="legend-item"><i style="background:#cbd5e0;height:2px"></i> Landsat/USGS Ref (x_ref)</span>
+                <span class="legend-item"><i style="background:#FFCC00;border:1px solid #000;border-radius:50%"></i> 3D Scripps RTK (z_water)</span>
+                <span class="legend-item"><i style="background:#0077C4;border-radius:50%"></i> PlanetScope 3m</span>
+                <span class="legend-item"><i style="background:#00d2d3;border-radius:50%"></i> Sentinel-2 10m</span>
+                <span class="legend-item"><i style="background:#ed8936;border-radius:50%"></i> Landsat 8/9 15m</span>
             `;
         } else if (stepNum === 7) {
             // Step 7: Change Rates & Storm Excursion Choropleth
